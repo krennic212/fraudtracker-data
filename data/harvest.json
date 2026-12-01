@@ -22933,5 +22933,29 @@
     "schemeId": "harvest-https-www-justice-gov-usao-sd-pr-former-sisseton-bb917cd86e",
     "usdAlleged": 4496007,
     "stage": "Sentenced"
+  },
+  {
+    "name": "VELUX Greenwood, LLC",
+    "city": "Columbia, SC",
+    "crime": "VELUX Agrees to Pay $11M to Resolve False Claim Act Allegations",
+    "usa": "VELUX Agrees to Pay $11M to Resolve False Claim Act Allegations",
+    "foreign": "Not stated in post",
+    "picked": "12/1/2026",
+    "entered": "Amount not stated",
+    "office": "TheJusticeDept",
+    "id": "harvest-https-www-justice-gov-usao-sc-pr-velux-agrees-pa-67daef61a6",
+    "when": "2026-12-01",
+    "text": "VELUX Agrees to Pay $11M to Resolve False Claim Act Allegations. COLUMBIA, S.C. — VELUX Greenwood, LLC and VELUX America, LLC have agreed to pay $11 million to resolve allegations that they made false certifications in connection with applications for and receipt of first-draw Paycheck Protection Program (PPP) loans. The United States alleged that VELUX Greenwood, LLC and VELUX America, LLC applied for and received first-draw PPP loans under the Coronavirus Aid, Relief, and Economic Security Act (the “CARES Act”), which were later forgiven, after falsely representing in their loan applications that they, together with their domestic and foreign affiliates, had no more than 500 employees, an eligibility requirement for first-draw PPP loans. Based on those alleged false representations, the United States further alleged that VELUX Greenwood, LLC and VELUX Source: official Justice Department press. Charges are allegations unless the page says convicted or a guilty plea. Presence not stated unless the page says so.",
+    "photo": "",
+    "via": "DOJ press feed",
+    "sourceUrl": "https://www.justice.gov/usao-sc/pr/velux-agrees-pay-11m-resolve-false-claim-act-allegations",
+    "voting": false,
+    "origin": "Federal program (see release)",
+    "confirmedBy": "DOJ",
+    "lat": 34.0007,
+    "lon": -81.0348,
+    "presence": "not_stated",
+    "scheme": "VELUX Greenwood, LLC",
+    "schemeId": "harvest-https-www-justice-gov-usao-sc-pr-velux-agrees-pa-98f88d3ef8"
   }
 ]
