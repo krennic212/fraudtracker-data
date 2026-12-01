@@ -4178,6 +4178,31 @@
       },
       "seat": "usao-edmo",
       "usdAlleged": 1974479
+    },
+    {
+      "date": "2026-11-30",
+      "link": "https://www.justice.gov/usao-sd/pr/former-sisseton-wahpeton-tribal-housing-officials-sentenced-5-years-federal-prison",
+      "title": "Former Sisseton-Wahpeton Tribal Housing Officials Sentenced to 5 Years in Federal Prison for Embezzling Over Four Million Dollars from the Tribe",
+      "stage": "Sentenced",
+      "teaser": "ABERDEEN - United States Attorney Ron Parsons announced that U.S. District Court Judge Charles B. Kornmann sentenced a Wilmot man and Sisseton woman convicted of Conspiracy to Commit Theft from a Program Receiving Federal Funds. Eric Shepherd, age 53, and Olivia Locke, age 60, were both sentenced to five years in federal prison, followed by three years of supervised release, and ordered to pay $4,496,006.81 in restitution jointly and severally to several tribal entities and a $100 special assessment each to the Federal Crime Victims Fund. Shepherd was the executive director of the Sisseton Wahpeton Housing Authority (SWHA) between September 2019 and July 2025. Locke was the chief financial officer. During that time, they conspired to embezzle nearly $4,500,000 from the SWHA, the I-29 Motel, and the Dakota Nation Development Corporation. The investigation was conducted by the FBI, the United States Attorney’s Office, and the Housing and Urban Development Office of Inspector General.",
+      "names": [
+        "Eric Shepherd",
+        "Olivia Locke"
+      ],
+      "places": {
+        "Eric Shepherd": {
+          "city": "Wilmot, SD",
+          "lat": 45.4094,
+          "lon": -96.8573
+        },
+        "Olivia Locke": {
+          "city": "Sisseton, SD",
+          "lat": 45.6644,
+          "lon": -97.0498
+        }
+      },
+      "seat": "usao-sd",
+      "usdAlleged": 4496007
     }
   ]
 }

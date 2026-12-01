@@ -258,6 +258,13 @@
     {
       "sourceUrl": "https://oig.hhs.gov/fraud/report-fraud/",
       "reason": "Krennic 2026-11-26: not a release (HHS-OIG tip page). Cyion Technologies LLC is re-listed from usao-ndca/pr/pleasanton-biotech-company-agrees-pay-over-half-million-dollars-resolve-allegations-it."
+    },
+    {
+      "sourceUrl": "https://www.justice.gov/opa/pr/medical-device-company-pay-53m-resolve-false-claims-act-allegations-relating-improper",
+      "match": "person",
+      "name": "America Inc.",
+      "reason": "Krennic 2026-11-24 standing OK for duplicate cleanups: same company as the kept row Karl Storz Endoscopy – America Inc. (USAO-NJ Nov 30, 2026 release, seeded). The OPA wrap parses to 'America Inc.'; it surfaced once the DOJ listing fix (2026-12-01) let the harvester see Nov 30 releases. Person-scoped.",
+      "decided": "Krennic 2026-11-24 (standing permission)"
     }
   ]
 }
