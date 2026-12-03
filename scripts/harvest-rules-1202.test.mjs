@@ -22,3 +22,8 @@ test("public housing benefit fraud is still kept", () => {
   assert.equal(keepBlob("Woman Charged", "She lied about her income to obtain public housing benefits."), true);
   assert.equal(keepBlob("Former Housing Authority Director Sentenced", "fraud involving public housing funds"), true);
 });
+
+test("a statute cite 'Section 844(i)' is not Section 8 housing (usao-edla Bywater arson, 2026-12-02)", () => {
+  assert.equal(keepBlob("Bywater Arsonist Pleads Guilty to Arson of Property Used in Interstate Commerce", "arson of property used in interstate commerce, in violation of Title 18 United States Code, Section 844(i)."), false);
+  assert.equal(keepBlob("Landlord Charged", "fraudulently collected Section 8 housing payments"), true);
+});
