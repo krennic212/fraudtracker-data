@@ -23389,5 +23389,29 @@
     "presence": "not_stated",
     "scheme": "Victor David Santos-Medina",
     "schemeId": "harvest-https-www-justice-gov-usao-pr-pr-convictions-thr-66c7b319be"
+  },
+  {
+    "name": "KYLE THOMSEN",
+    "city": "New Orleans, LA",
+    "crime": "Bywater Arsonist Pleads Guilty to Arson of Property Used in Interstate Commerce",
+    "usa": "Bywater Arsonist Pleads Guilty to Arson of Property Used in Interstate Commerce",
+    "foreign": "Not stated in post",
+    "picked": "12/2/2026",
+    "entered": "Amount not stated",
+    "office": "TheJusticeDept",
+    "id": "harvest-https-www-justice-gov-usao-edla-pr-bywater-arson-2ca1fc59dc",
+    "when": "2026-12-02",
+    "text": "Bywater Arsonist Pleads Guilty to Arson of Property Used in Interstate Commerce. NEW ORLEANS , LOUISIANA – U.S. Attorney David I. Courcelle announced that on December 2, 2026, KYLE THOMSEN (“THOMSEN”) , age 36, a resident of New Orleans, pled guilty before U.S. District Court Judge Lance M. Africk to the one-count indictment charging him with arson of property used in interstate commerce, in violation of Title 18 United States Code, Section 844(i). Source: official Justice Department press. Charges are allegations unless the page says convicted or a guilty plea. Presence not stated unless the page says so.",
+    "photo": "",
+    "via": "DOJ press feed",
+    "sourceUrl": "https://www.justice.gov/usao-edla/pr/bywater-arsonist-pleads-guilty-arson-property-used-interstate-commerce",
+    "voting": false,
+    "origin": "HUD / housing",
+    "confirmedBy": "DOJ",
+    "lat": 29.9511,
+    "lon": -90.0715,
+    "presence": "not_stated",
+    "scheme": "KYLE THOMSEN",
+    "schemeId": "harvest-https-www-justice-gov-usao-edla-pr-bywater-arson-31634f7043"
   }
 ]
