@@ -1,16 +1,18 @@
 {
-  "checkedAt": 1796318035145,
+  "checkedAt": 1796340423328,
   "added": [
-    "OTHER INDICTMENTS Efren Gonzalo Castillo-Martinez",
-    "Juan Pablo Gonzalez-Barrera",
-    "Maximo Hernandez-Hernandez",
-    "Luis Gerardo Pinera-Burciaga",
-    "Rafael Rosales-Arroyo",
-    "Margarito Rosales-Barrera",
-    "Leonel Sierra-Espinobarros"
+    "Juri Karunas",
+    "Steve Poulin",
+    "Mosammat Begum",
+    "LaRhonda Maxwell",
+    "LaRhonda Mechelle Maxwell",
+    "LaRhonda M. Maxwell",
+    "Derichebourg Recycling USA Inc.",
+    "Akinpelumi Olawale Oyewusi",
+    "Philippe Oliver Gadie"
   ],
   "enriched": [],
   "laterStages": [],
-  "scanned": 1095,
+  "scanned": 1081,
   "note": "Hourly: justice.gov + seed releases + Invasion Update official voting rows + USDA + HHS/SBA/SSA/IRS/DOL/VA OIG + Idaho AG Medicaid-fraud newsroom + state election-crime newsrooms (AGs, FDLE, SOS; voting releases only) + verified news that cites an official charging paper. Headline-only rows dropped. Named people and named operations kept."
 }
