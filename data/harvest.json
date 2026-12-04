@@ -10604,7 +10604,7 @@
     "office": "TheJusticeDept",
     "id": "harvest-https-www-justice-gov-usao-cdca-pr-la-health-car-9417073213",
     "when": "2026-10-22",
-    "text": "L.A. Health Care Fraud Takedown Results in 15 Defendants Charged, Including Six Medical Professionals, with $2 Billion in Losses Alleged. Dr. Richard Keech, 83, of Torrance, is charged by information in connection with a scheme to defraud Medicare by causing over $10 million in false and fraudulent claims for unnecessary hospice services. Source: official Justice Department press. Stage: Charged (not convicted). Charges are allegations unless the page says convicted or a guilty plea. Presence not stated unless the page says so.",
+    "text": "L.A. Health Care Fraud Takedown Results in 15 Defendants Charged, Including Six Medical Professionals, with $2 Billion in Losses Alleged. Dr. Richard Keech, 83, of Torrance, is charged by information in connection with a scheme to defraud Medicare by causing over $10 million in false and fraudulent claims for unnecessary hospice services. Update (\"Former Medical Director for North Hollywood Hospice Companies Pleads Guilty to $10.1 Million Hospice Care Con on Medicare\", Dec 3, 2026): Richard Keech, 83, of Torrance, pleaded guilty to one count of health care fraud. Source: official Justice Department press. Stage: Pleaded guilty. Charges are allegations unless the page says convicted or a guilty plea. Presence not stated unless the page says so.",
     "photo": "",
     "via": "DOJ press feed",
     "sourceUrl": "https://www.justice.gov/usao-cdca/pr/la-health-care-fraud-takedown-results-15-defendants-charged-including-six-medical",
@@ -10617,7 +10617,8 @@
     "scheme": "Richard Keech",
     "schemeId": "harvest-https-www-justice-gov-usao-cdca-pr-la-health-car-cf021842ef-keech-hospice",
     "usdAlleged": 10000000,
-    "stage": "Charged"
+    "stage": "Pleaded guilty",
+    "stageSourceUrl": "https://www.justice.gov/usao-cdca/pr/former-medical-director-north-hollywood-hospice-companies-pleads-guilty-101-million"
   },
   {
     "name": "Armani Raffi",

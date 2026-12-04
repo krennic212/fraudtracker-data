@@ -1,19 +1,10 @@
 {
-  "checkedAt": 1796343590167,
-  "added": [
-    "Lynn Galbraith",
-    "DENNIS A. BRADLEY, JR.",
-    "Marilyn Ethel Harp",
-    "Marvin Selim Nunez Perez",
-    "Kenet Barahona Salmeron",
-    "Hector Geovany Perez",
-    "Jose Alexander Rodriguez Murcia",
-    "Nancy Elizabeth Linares Alvarenga",
-    "Shruti Chola",
-    "Admir Didovic"
-  ],
+  "checkedAt": 1796377029610,
+  "added": [],
   "enriched": [],
-  "laterStages": [],
-  "scanned": 1077,
+  "laterStages": [
+    "Richard Keech (Charged -> Pleaded guilty)"
+  ],
+  "scanned": 1109,
   "note": "Hourly: justice.gov + seed releases + Invasion Update official voting rows + USDA + HHS/SBA/SSA/IRS/DOL/VA OIG + Idaho AG Medicaid-fraud newsroom + state election-crime newsrooms (AGs, FDLE, SOS; voting releases only) + verified news that cites an official charging paper. Headline-only rows dropped. Named people and named operations kept."
 }
