@@ -1,10 +1,18 @@
 {
-  "checkedAt": 1796377029610,
-  "added": [],
-  "enriched": [],
-  "laterStages": [
-    "Richard Keech (Charged -> Pleaded guilty)"
+  "checkedAt": 1796409099590,
+  "added": [
+    "Dacian Tudor Barbul",
+    "Florin Ioan Moisin",
+    "Turbo Air, Inc.",
+    "Reginald Douglas",
+    "ApolloMDx LLC",
+    "Chanz Milik-Jalal Miller",
+    "Emylee Thai",
+    "Xuefang Zhu",
+    "Kai Lin"
   ],
-  "scanned": 1109,
+  "enriched": [],
+  "laterStages": [],
+  "scanned": 1102,
   "note": "Hourly: justice.gov + seed releases + Invasion Update official voting rows + USDA + HHS/SBA/SSA/IRS/DOL/VA OIG + Idaho AG Medicaid-fraud newsroom + state election-crime newsrooms (AGs, FDLE, SOS; voting releases only) + verified news that cites an official charging paper. Headline-only rows dropped. Named people and named operations kept."
 }
