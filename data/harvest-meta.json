@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-03T23:27:03.542Z",
-  "rows": 965,
-  "schemes": 579,
-  "harvestSha256": "e4321845fc9daa7ab8b9c5b18fa613b20eb11c26216df0b8d7df39cac6e89e07",
+  "updatedAt": "2026-12-04T00:19:50.379Z",
+  "rows": 975,
+  "schemes": 585,
+  "harvestSha256": "16dd973abfa04ee3fa6d54c0a569e347860d48bfbf1d19131599ae04b5f346c4",
   "source": "https://github.com/krennic212/fraudtracker-data"
 }
