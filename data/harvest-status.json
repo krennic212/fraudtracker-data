@@ -1,18 +1,13 @@
 {
-  "checkedAt": 1796409099590,
+  "checkedAt": 1796423274706,
   "added": [
-    "Dacian Tudor Barbul",
-    "Florin Ioan Moisin",
-    "Turbo Air, Inc.",
-    "Reginald Douglas",
-    "ApolloMDx LLC",
-    "Chanz Milik-Jalal Miller",
-    "Emylee Thai",
-    "Xuefang Zhu",
-    "Kai Lin"
+    "Galata Chemicals, LLC",
+    "Jean Robert Casimir",
+    "Luis Enrique Villegas Brownell",
+    "Cleon Murray"
   ],
   "enriched": [],
   "laterStages": [],
-  "scanned": 1102,
+  "scanned": 1098,
   "note": "Hourly: justice.gov + seed releases + Invasion Update official voting rows + USDA + HHS/SBA/SSA/IRS/DOL/VA OIG + Idaho AG Medicaid-fraud newsroom + state election-crime newsrooms (AGs, FDLE, SOS; voting releases only) + verified news that cites an official charging paper. Headline-only rows dropped. Named people and named operations kept."
 }
