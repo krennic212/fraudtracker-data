@@ -1,13 +1,11 @@
 {
-  "checkedAt": 1796423274706,
+  "checkedAt": 1796427308660,
   "added": [
-    "Galata Chemicals, LLC",
-    "Jean Robert Casimir",
-    "Luis Enrique Villegas Brownell",
-    "Cleon Murray"
+    "Robert Manning",
+    "Alexander Daravina"
   ],
   "enriched": [],
   "laterStages": [],
-  "scanned": 1098,
+  "scanned": 1119,
   "note": "Hourly: justice.gov + seed releases + Invasion Update official voting rows + USDA + HHS/SBA/SSA/IRS/DOL/VA OIG + Idaho AG Medicaid-fraud newsroom + state election-crime newsrooms (AGs, FDLE, SOS; voting releases only) + verified news that cites an official charging paper. Headline-only rows dropped. Named people and named operations kept."
 }
