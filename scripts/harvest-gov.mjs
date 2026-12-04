@@ -925,12 +925,22 @@ export function nonCitizenInRelease(text) {
  * carries the wording, or the release has a single defendant and its title/lead carries it
  * ("Illegal alien sentenced ... a Chinese national ..." with one defendant, Jin).
  */
+const EACH_STATUS = /^(?:Each(?: defendant| of them)? is|All (?:(?:two|three|four|five|six|seven|eight|nine|ten|\d+)(?: defendants)?|of them|of the(?: \w+)? defendants) are) /;
 export function nonCitizenStatedFor(name, text, single = false) {
   const sents = sentencesOf(text);
   const words = String(name || "").replace(/\b(?:Jr|Sr|II|III|IV)\.?$/i, "").trim().split(/\s+/).filter(Boolean);
   const sur = words.length ? words[words.length - 1] : "";
   const re = sur && sur.length > 1 ? new RegExp(`\\b${sur.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}\\b`, "i") : null;
   if (re && sents.some((s) => re.test(s) && nonCitizenSentence(s))) return true;
+  // 2026-12-03 (standing OK for dry-run-clean rule fixes; mirrors invasionupdate-data guards.mjs): a ";"-list of
+  // defendants naming this person, closed by one collective status sentence right after it ("...; and Nancy Elizabeth
+  // Linares Alvarenga, 35, who have pleaded not guilty. Each is a Honduran national residing in Southern California.",
+  // E.D. Cal. Dec 3, 2026) states it for every person in that list. U.S.-citizen wording there never counts.
+  if (re) for (let i = 0; i + 1 < sents.length; i++) {
+    if (!re.test(sents[i]) || !/;\s/.test(sents[i])) continue;
+    const next = sents[i + 1];
+    if (EACH_STATUS.test(next) && !/\bU\.?S\.? citizens?\b|\bUnited States citizens?\b|\bnaturali[sz]ed\b|\bdual\b/i.test(next) && nonCitizenSentence(next)) return true;
+  }
   return single && sents.some(nonCitizenSentence);
 }
 /** Private-victim fraud release that may still go on the ledger: fraud, not a dropped crime, non-citizen stated. */

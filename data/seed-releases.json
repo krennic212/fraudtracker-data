@@ -4203,6 +4203,122 @@
       },
       "seat": "usao-sd",
       "usdAlleged": 4496007
+    },
+    {
+      "date": "2026-12-03",
+      "link": "https://www.justice.gov/usao-cdca/pr/nurse-who-ran-oc-hospice-care-facility-sentenced-15-months-federal-prison-running",
+      "title": "Nurse Who Ran O.C. Hospice Care Facility Sentenced to 15 Months in Federal Prison for Running Multimillion-Dollar Medicare Fraud",
+      "stage": "Sentenced",
+      "teaser": "LOS ANGELES – A nurse who ran a Garden Grove-based hospice care facility was sentenced today to 15 months in federal prison for submitting more than $2.2 million in fraudulent claims to Medicare by seeking reimbursement for treating patients who were not terminally ill. Lynn Galbraith, 60, of Anaheim, was sentenced by United States District Judge John A. Kronstadt, who also ordered her to pay $2,140,606 in restitution. Galbraith pleaded guilty on August 27 to one count of health care fraud.",
+      "names": [
+        "Lynn Galbraith"
+      ],
+      "places": {
+        "Lynn Galbraith": {
+          "city": "Anaheim, CA",
+          "lat": 33.8366,
+          "lon": -117.9143
+        }
+      },
+      "usdAlleged": 2200000
+    },
+    {
+      "date": "2026-12-03",
+      "link": "https://www.justice.gov/usao-ct/pr/former-state-senator-who-illegally-obtained-public-election-funds-sentenced",
+      "title": "Former State Senator Who Illegally Obtained Public Election Funds is Sentenced",
+      "stage": "Sentenced",
+      "teaser": "David X. Sullivan, United States Attorney for the District of Connecticut, announced that former Connecticut State Senator DENNIS A. BRADLEY, JR., 42, of Bridgeport, was sentenced today by U.S. District Judge Victor A. Bolden in New Haven to two years of probation, the first 30 days of which Bradley must spend in home confinement, for defrauding Connecticut’s program for publicly funding political campaigns during his 2018 run for State Senate. On July 10, 2018, relying on the false and misleading information contained in Bradley’s filings, SEEC issued the campaign $84,140 in public funds.",
+      "names": [
+        "DENNIS A. BRADLEY, JR."
+      ],
+      "places": {
+        "DENNIS A. BRADLEY, JR.": {
+          "city": "Bridgeport, CT",
+          "lat": 41.1865,
+          "lon": -73.1952
+        }
+      },
+      "usdAlleged": 84140
+    },
+    {
+      "date": "2026-12-03",
+      "link": "https://www.justice.gov/usao-wdmi/pr/2026_1203_Harp_M_Sentenced",
+      "title": "Former Ionia Township Treasurer Sentenced for Embezzling Ionia Township Tax Funds",
+      "stage": "Sentenced",
+      "teaser": "GRAND RAPIDS, MICHIGAN – U.S. Attorney for the Western District of Michigan Timothy VerHey today announced that Marilyn Ethel Harp, 74, of Ionia, Michigan was ordered to serve a federal sentence of 30 months in prison. Harp previously pled guilty to bank fraud and admitted that she misappropriated tax funds while serving as the Treasurer of Ionia Township, Michigan. Between 2014 and 2025, Harp diverted much of this money – $747,025 – for her own benefit. When others began to suspect that Harp was stealing public funds, she attempted to cover her tracks by fabricating some records and destroying others.",
+      "names": [
+        "Marilyn Ethel Harp"
+      ],
+      "places": {
+        "Marilyn Ethel Harp": {
+          "city": "Ionia, MI",
+          "lat": 42.9873,
+          "lon": -85.0711
+        }
+      },
+      "usdAlleged": 747025
+    },
+    {
+      "date": "2026-12-03",
+      "link": "https://www.justice.gov/usao-edca/pr/manager-fraud-scheme-sentenced-3-years-prison-stealing-checks-mailboxes-across",
+      "title": "Manager of fraud scheme sentenced to 3 years in prison for stealing checks from mailboxes across Sacramento Valley Counties and elsewhere",
+      "stage": "Sentenced",
+      "teaser": "SACRAMENTO, Calif. — Marvin Selim Nunez Perez, 41, a Honduran national illegally residing in Los Angeles, was sentenced today by U.S. District Judge Daniel J. Calabretta to three years in prison for his role in a large-scale mail theft and counterfeit check fraud scheme that targeted victims in the Sacramento region and elsewhere, U.S. Attorney Eric Grant announced. In total, the conspirators used the identities of at least 211 victims to negotiate more than $1.3 million in counterfeit checks. Nunez pleaded guilty on April 23, 2026, to conspiracy to commit bank fraud.",
+      "names": [
+        "Marvin Selim Nunez Perez"
+      ],
+      "nationality": {
+        "Marvin Selim Nunez Perez": "a Honduran national illegally residing in Los Angeles"
+      },
+      "places": {
+        "Marvin Selim Nunez Perez": {
+          "city": "Los Angeles, CA",
+          "lat": 34.05,
+          "lon": -118.25
+        }
+      },
+      "usdAlleged": 1300000
+    },
+    {
+      "date": "2026-12-03",
+      "link": "https://www.justice.gov/usao-edca/pr/manager-fraud-scheme-sentenced-3-years-prison-stealing-checks-mailboxes-across",
+      "title": "Manager of fraud scheme sentenced to 3 years in prison for stealing checks from mailboxes across Sacramento Valley Counties and elsewhere",
+      "stage": "Charged",
+      "teaser": "In total, the conspirators used the identities of at least 211 victims to negotiate more than $1.3 million in counterfeit checks. Charges are pending against the co-defendants: Kenet Barahona Salmeron, 36; Hector Geovany Perez, 45; Jose Alexander Rodriguez Murcia, 58; and Nancy Elizabeth Linares Alvarenga, 35, who have pleaded not guilty. Each is a Honduran national residing in Southern California.",
+      "names": [
+        "Kenet Barahona Salmeron",
+        "Hector Geovany Perez",
+        "Jose Alexander Rodriguez Murcia",
+        "Nancy Elizabeth Linares Alvarenga"
+      ],
+      "nationality": {
+        "Kenet Barahona Salmeron": "Each is a Honduran national",
+        "Hector Geovany Perez": "Each is a Honduran national",
+        "Jose Alexander Rodriguez Murcia": "Each is a Honduran national",
+        "Nancy Elizabeth Linares Alvarenga": "Each is a Honduran national"
+      },
+      "places": {
+        "Kenet Barahona Salmeron": {
+          "city": "Sacramento, CA",
+          "lat": 38.58,
+          "lon": -121.49
+        },
+        "Hector Geovany Perez": {
+          "city": "Sacramento, CA",
+          "lat": 38.58,
+          "lon": -121.49
+        },
+        "Jose Alexander Rodriguez Murcia": {
+          "city": "Sacramento, CA",
+          "lat": 38.58,
+          "lon": -121.49
+        },
+        "Nancy Elizabeth Linares Alvarenga": {
+          "city": "Sacramento, CA",
+          "lat": 38.58,
+          "lon": -121.49
+        }
+      }
     }
   ]
 }
