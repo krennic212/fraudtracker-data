@@ -4319,6 +4319,42 @@
           "lon": -121.49
         }
       }
+    },
+    {
+      "date": "2026-12-04",
+      "link": "https://www.justice.gov/usao-ndms/pr/marshall-county-resident-found-guilty-conspiracy-commit-mail-fraud",
+      "title": "Marshall County Resident Found Guilty of Conspiracy to Commit Mail Fraud",
+      "stage": "Convicted",
+      "teaser": "OXFORD, MS – Bridget Davis, 49, of Holly Springs was found guilty by a federal jury for conspiracy to commit mail fraud. According to trial testimony and trial exhibits, Bridget Davis conspired with others to devise a scheme to defraud the U.S. Department of Agriculture’s Discrimination Financial Assistance Program (“DFAP”). As a result of the submission of fraudulent applications, Davis caused approximately $1 million in DFAP funds to be mailed to recipients not entitled to receive the funds.",
+      "names": [
+        "Bridget Davis"
+      ],
+      "places": {
+        "Bridget Davis": {
+          "city": "Holly Springs, MS",
+          "lat": 34.7676,
+          "lon": -89.4487
+        }
+      },
+      "usdAlleged": 1000000
+    },
+    {
+      "date": "2026-12-04",
+      "link": "https://www.justice.gov/usao-nj/pr/new-york-attorney-admits-covid-19-fraud-scheme",
+      "title": "New York Attorney Admits to COVID-19 Fraud Scheme",
+      "stage": "Pleaded guilty",
+      "teaser": "NEWARK N.J. – A New York attorney admitted to fraudulently obtaining at least $476,547 in fraudulent COVID-19 relief funds that were intended for small businesses distressed by the pandemic, U.S. Attorney Robert Frazer announced. Abel Pierre, 49, of Hempstead, New York, pleaded guilty on December 3, 2026, before U.S. District Judge Esther Salas to one count of wire fraud. Beginning in May 2020, Pierre participated in a scheme to defraud a lender and the Small Business Administration to obtain federal COVID-19 emergency relief money by submitting at least four fraudulent Paycheck Protection Program (PPP) and Economic Injury Disaster Loan (EIDL) applications on behalf of businesses he claimed to own.",
+      "names": [
+        "Abel Pierre"
+      ],
+      "places": {
+        "Abel Pierre": {
+          "city": "Hempstead, NY",
+          "lat": 40.7062,
+          "lon": -73.6187
+        }
+      },
+      "usdAlleged": 476547
     }
   ]
 }
