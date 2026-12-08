@@ -1,20 +1,17 @@
 {
-  "checkedAt": 1796686325378,
+  "checkedAt": 1796688941344,
   "added": [
-    "Deborah Hodges",
-    "Ramon Heriberto Cerda Jr.",
-    "Border Patrol Agent",
-    "BRANDON HUNTER-CARNEY",
-    "Viacheslav Slabenko",
-    "Mario Jose Baez Romero",
-    "Tracey Salaices Garcia",
-    "Manuel Antonio Baez",
-    "RHYTHM MANAGEMENT GROUP LLC"
+    "AREION BANKS",
+    "Kenneth Lawson",
+    "Timothy Garrison",
+    "Daniel Michael Bibeau",
+    "Jose Angel Aranguren Hernandez",
+    "Giuseppe Antonio Ragno Villegas",
+    "Luigi Jose Chirinos Perez",
+    "Yury Carolina Uzcategui Gutierrez"
   ],
   "enriched": [],
-  "laterStages": [
-    "Paulo Silva (Charged -> Pleaded guilty)"
-  ],
-  "scanned": 1096,
+  "laterStages": [],
+  "scanned": 1101,
   "note": "Hourly: justice.gov + seed releases + Invasion Update official voting rows + USDA + HHS/SBA/SSA/IRS/DOL/VA OIG + Idaho AG Medicaid-fraud newsroom + state election-crime newsrooms (AGs, FDLE, SOS; voting releases only) + verified news that cites an official charging paper. Headline-only rows dropped. Named people and named operations kept."
 }
