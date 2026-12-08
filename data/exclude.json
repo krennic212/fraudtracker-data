@@ -265,6 +265,14 @@
       "name": "America Inc.",
       "reason": "Krennic 2026-11-24 standing OK for duplicate cleanups: same company as the kept row Karl Storz Endoscopy – America Inc. (USAO-NJ Nov 30, 2026 release, seeded). The OPA wrap parses to 'America Inc.'; it surfaced once the DOJ listing fix (2026-12-01) let the harvester see Nov 30 releases. Person-scoped.",
       "decided": "Krennic 2026-11-24 (standing permission)"
+    },
+    {
+      "sourceUrl": "https://www.justice.gov/usao-wdtx/pr/former-us-border-patrol-agent-sentenced-federal-prison-defrauding-taxpayers",
+      "id": "harvest-https-www-justice-gov-usao-wdtx-pr-former-us-bor-c2efebe06a",
+      "name": "Border Patrol Agent",
+      "match": "person",
+      "reason": "Name glitch / duplicate cleanup (Krennic standing OK 2026-11-24): job title parsed as a name from the release's lead sentence ('A former United States Border Patrol Agent was sentenced'); same person and case as the kept row Ramon Heriberto Cerda Jr. Person-scoped so Cerda stays listed.",
+      "decided": "Tech 2026-12-07 under Krennic standing OK 2026-11-24"
     }
   ]
 }

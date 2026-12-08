@@ -4355,6 +4355,127 @@
         }
       },
       "usdAlleged": 476547
+    },
+    {
+      "date": "2026-12-06",
+      "link": "https://www.justice.gov/usao-edla/pr/slidell-woman-sentenced-21-months-conspiring-embezzle-orleans-parish-sheriffs-office",
+      "title": "Slidell Woman Sentenced to 21 Months for Conspiring to Embezzle from Orleans Parish Sheriff’s Office",
+      "stage": "Sentenced",
+      "teaser": "NEW ORLEANS – AREION BANKS (“BANKS”), age 34, a resident of Slidell, was sentenced to 21 months in prison for conspiracy to commit theft and bribery concerning a program receiving federal funds, in violation of Title 18, United States Code, Sections 371, 666(a)(1)(A), and 666(a)(1)(B), announced U.S. According to court documents, on or about August 10, 2023, the United States Department of Justice (DOJ) awarded the Orleans Parish Sheriff’s Office (OPSO) a $3.907 million Byrne Discretionary Grant entitled “Technology, Equipment, and Programming Improvements to Support People in Custody and Streamline Reentry” (“DOJ grant”). United States District Judge Lance M. Africk sentenced BANKS to twenty-one months of imprisonment, followed by three years of supervised release.",
+      "names": [
+        "AREION BANKS"
+      ],
+      "places": {
+        "AREION BANKS": {
+          "city": "Slidell, LA",
+          "lat": 30.2784,
+          "lon": -89.7712
+        }
+      },
+      "schemeKey": "edla-opso-doj-grant-theft"
+    },
+    {
+      "date": "2026-12-06",
+      "link": "https://www.justice.gov/usao-edla/pr/slidell-woman-sentenced-21-months-conspiring-embezzle-orleans-parish-sheriffs-office",
+      "title": "Slidell Woman Sentenced to 21 Months for Conspiring to Embezzle from Orleans Parish Sheriff’s Office",
+      "stage": "Pleaded guilty",
+      "teaser": "BANKS’s co-conspirator, Kenneth Lawson, was employed by the Orleans Parish Sheriff’s Office (OPSO) as Grants Manager in OPSO’s Grants Department between approximately August 2022 and November 29, 2024. Lawson and BANKS diverted and attempted to divert more than $45,000 from OPSO in this manner on at least four occasions. For his role in the scheme, Lawson pleaded guilty on January 26, 2026, to conspiracy to commit theft and bribery concerning a program receiving federal funds, in violation of Title 18, United States Code, Sections 371, 666(a)(1)(A), and 666(a)(1)(B).",
+      "names": [
+        "Kenneth Lawson"
+      ],
+      "places": {
+        "Kenneth Lawson": {
+          "city": "New Orleans, LA",
+          "lat": 29.9605,
+          "lon": -90.0753
+        }
+      },
+      "schemeKey": "edla-opso-doj-grant-theft"
+    },
+    {
+      "date": "2026-12-07",
+      "link": "https://www.justice.gov/opa/pr/washington-return-preparer-indicted-conspiracy-and-preparing-false-tax-returns",
+      "title": "Washington Return Preparer Indicted for Conspiracy and Preparing False Tax Returns",
+      "stage": "Charged",
+      "teaser": "An indictment was unsealed today in the District of Colorado charging a Washington tax preparer with conspiring to defraud the IRS and preparing false tax returns. According to the indictment, Timothy Garrison of Burlington, Washington, owned the Bill Carson Company, which he began using in 2015 to receive funds from his preparation of tax returns. In October 2021, Garrison, a professional return preparer since at least 1973, allegedly began conspiring with a Colorado-based client to defraud the IRS by submitting false returns that helped a client evade taxes on approximately $3 million in income earned in the years 2013 through 2021. Garrison was charged with one count of conspiring to defraud the IRS and ten counts of aiding or assisting in the preparation of false tax returns.",
+      "names": [
+        "Timothy Garrison"
+      ],
+      "places": {
+        "Timothy Garrison": {
+          "city": "Burlington, WA",
+          "lat": 48.4757,
+          "lon": -122.3254
+        }
+      },
+      "seat": "usao-co",
+      "schemeKey": "co-garrison-false-returns"
+    },
+    {
+      "date": "2026-12-07",
+      "link": "https://www.justice.gov/usao-nv/pr/two-individuals-charged-theft-government-funds",
+      "title": "Two Individuals Charged for Theft of Government Funds",
+      "stage": "Charged",
+      "teaser": "Daniel Michael Bibeau, also known as “Bryon Fortun,” “Bryon Patric Fortun,” and “Bryon Patrick Fortun,” a Canadian national, made his initial appearance in court on November 25, 2026, for allegedly impersonating a United States citizen, using a victim’s identity to submit an application for a United States passport, and applying for Social Security Retirement Insurance Benefits. Bibeau was indicted with one count of false statement in application and use of a passport, one count of fraudulent use of SSN, one count of aggravated identity theft, and one count of theft of government money.",
+      "names": [
+        "Daniel Michael Bibeau"
+      ],
+      "nationality": {
+        "Daniel Michael Bibeau": "a Canadian national"
+      },
+      "places": {
+        "Daniel Michael Bibeau": {
+          "city": "Las Vegas, NV",
+          "lat": 36.17,
+          "lon": -115.14
+        }
+      },
+      "schemeKey": "nv-bibeau-ssa-theft",
+      "usdAlleged": 37064
+    },
+    {
+      "date": "2026-12-07",
+      "link": "https://www.justice.gov/opa/pr/31-foreign-nationals-including-illegal-aliens-indicted-730m-aca-enrollment-fraud-scheme",
+      "title": "31 Foreign Nationals, Including Illegal Aliens, Indicted in $730M ACA Enrollment Fraud Scheme",
+      "stage": "Charged",
+      "teaser": "Thirty-one foreign nationals from South America were indicted in the Western District of Missouri for their role in a sprawling and complex conspiracy to defraud the federal government, health insurance companies, state insurance regulators, and an online testing company. The 31 defendants are from South America with 30 being Venezuelan nationals and one being a Columbian national. As alleged in the Indictment, the charged scheme resulted in at least 536,000 fictitious people being enrolled in approximately 144,800 federally subsidized health insurance policies. Screen capture of social media posts showing defendant Yury Carolina Uzcategui Gutierrez with horse Screen capture of social media posts showing defendant Yury Carolina Uzcategui Gutierrez with horse For this alleged criminal conduct, the 31 defendants are charged in 92 counts with conspiracy to commit wire fraud, wire fraud, conspiracy to commit aggravated identity theft, and aggravated identity theft. Testing photos of defendant Jose Angel Aranguren Hernandez. Testing photos of defendant Giuseppe Antonio Ragno Villegas. Testing photos of defendant Luigi Jose Chirinos Perez. Screen capture of social media posts showing defendant Yury Carolina Uzcategui Gutierrez with horse.",
+      "names": [
+        "Jose Angel Aranguren Hernandez",
+        "Giuseppe Antonio Ragno Villegas",
+        "Luigi Jose Chirinos Perez",
+        "Yury Carolina Uzcategui Gutierrez"
+      ],
+      "nationality": {
+        "Jose Angel Aranguren Hernandez": "Thirty-one foreign nationals from South America",
+        "Giuseppe Antonio Ragno Villegas": "Thirty-one foreign nationals from South America",
+        "Luigi Jose Chirinos Perez": "Thirty-one foreign nationals from South America",
+        "Yury Carolina Uzcategui Gutierrez": "Thirty-one foreign nationals from South America"
+      },
+      "places": {
+        "Jose Angel Aranguren Hernandez": {
+          "city": "Kansas City, MO",
+          "lat": 39.1,
+          "lon": -94.58
+        },
+        "Giuseppe Antonio Ragno Villegas": {
+          "city": "Kansas City, MO",
+          "lat": 39.1,
+          "lon": -94.58
+        },
+        "Luigi Jose Chirinos Perez": {
+          "city": "Kansas City, MO",
+          "lat": 39.1,
+          "lon": -94.58
+        },
+        "Yury Carolina Uzcategui Gutierrez": {
+          "city": "Kansas City, MO",
+          "lat": 39.1,
+          "lon": -94.58
+        }
+      },
+      "seat": "usao-wdmo",
+      "schemeKey": "wdmo-aca-enrollment-730m",
+      "usdAlleged": 730000000
     }
   ]
 }
