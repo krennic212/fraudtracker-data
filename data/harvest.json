@@ -24921,5 +24921,29 @@
     "usdAlleged": 730000000,
     "nationality": "Thirty-one foreign nationals from South America",
     "stage": "Charged"
+  },
+  {
+    "name": "PLLC",
+    "city": "Dallas, TX",
+    "crime": "Former operator of Texas dental practices agrees to pay $3.9 million to resolve allegations of false Medicaid claims for pediatric dental services",
+    "usa": "Former operator of Texas dental practices agrees to pay $3.9 million to resolve allegations of false Medicaid claims for pediatric dental services",
+    "foreign": "Not stated in post",
+    "picked": "12/8/2026",
+    "entered": "Amount not stated",
+    "office": "TheJusticeDept",
+    "id": "harvest-https-www-justice-gov-usao-ndtx-pr-former-operat-9f3f416543",
+    "when": "2026-12-08",
+    "text": "Former operator of Texas dental practices agrees to pay $3.9 million to resolve allegations of false Medicaid claims for pediatric dental services. DALLAS – United States Attorney for the Northern District of Texas Ryan Raybould announced today that SOH of Texas, Samson Liu, PLLC (\"SOH Dental\"), a former operator of dental practices throughout Texas, has agreed to pay $3.9 million to resolve allegations that it violated the False Claims Act by knowingly submitting, or causing the submission of, claims for pediatric dental services that were influenced by unlawful kickbacks. “Kickbacks corrupt medical decision‑making and drain scarce resources from healthcare programs designed to serve the patients who need them most,” said U.S. Attorney Ryan Raybould. “Paying beneficiaries and marketers to steer patients into reimbursable dental services contravenes the Anti‑Kickback Statute and undermines the integrity of the Texas Medicaid program.  Source: official Justice Department press. Charges are allegations unless the page says convicted or a guilty plea. Presence not stated unless the page says so.",
+    "photo": "",
+    "via": "DOJ press feed",
+    "sourceUrl": "https://www.justice.gov/usao-ndtx/pr/former-operator-texas-dental-practices-agrees-pay-39-million-resolve-allegations-false",
+    "voting": false,
+    "origin": "Medicare / Medicaid",
+    "confirmedBy": "DOJ",
+    "lat": 32.7767,
+    "lon": -96.797,
+    "presence": "not_stated",
+    "scheme": "PLLC",
+    "schemeId": "harvest-https-www-justice-gov-usao-ndtx-pr-former-operat-e3cf53fc1a"
   }
 ]

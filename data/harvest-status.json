@@ -1,17 +1,10 @@
 {
-  "checkedAt": 1796688941344,
+  "checkedAt": 1796743977888,
   "added": [
-    "AREION BANKS",
-    "Kenneth Lawson",
-    "Timothy Garrison",
-    "Daniel Michael Bibeau",
-    "Jose Angel Aranguren Hernandez",
-    "Giuseppe Antonio Ragno Villegas",
-    "Luigi Jose Chirinos Perez",
-    "Yury Carolina Uzcategui Gutierrez"
+    "PLLC"
   ],
   "enriched": [],
   "laterStages": [],
-  "scanned": 1101,
+  "scanned": 1085,
   "note": "Hourly: justice.gov + seed releases + Invasion Update official voting rows + USDA + HHS/SBA/SSA/IRS/DOL/VA OIG + Idaho AG Medicaid-fraud newsroom + state election-crime newsrooms (AGs, FDLE, SOS; voting releases only) + verified news that cites an official charging paper. Headline-only rows dropped. Named people and named operations kept."
 }
