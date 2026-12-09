@@ -1,3 +1,9 @@
+## 2026-12-08 (evening) daily missed-cases check (covers Mon Dec 7 evening through Tue Dec 8)
+- Seeded (data/seed-releases.json): Kent Ellsworth (OPA Dec 8, Sentenced, abusive-trust tax shelter, scheme to defraud the IRS, ~$17M tax loss, Arizona -> Phoenix, AZ pin); Samuel Yehdego (D. Me. Dec 8, civil FCA/FIRREA complaint filed, PPP loan $20,833, Portland ME; same class as the live "DOJ Sues" Capstone Diagnostics row).
+- Cleanup (standing OK Nov 24): name-fixes.json renames the glitch row "PLLC" (N.D. Tex. Dec 8 SOH Dental Medicaid kickback FCA settlement) to "SOH of Texas, Samson Liu, PLLC" as the release prints it; id unchanged.
+- Dry run (local harvest in a worktree): 1016 -> 1018 rows, only the 2 seeds added and the PLLC rename; nothing else changed. Tests 261/261.
+- Already listed: Jeremy Koski, Heritage Products, Anthony Derrico, Marisol Colon, Deborah Hodges, Dalton Leslie. Skipped: private-victim fraud with no non-citizen wording (Regan SDNY Ponzi, Higgins investment adviser, Flanagan/Amazon, Marthans solar, Krstic crypto, Baptiste access device).
+
 ## 2026-12-07 (evening) daily missed-cases check (covers Fri Dec 4 evening through Mon Dec 7)
 - Rule fix (standing OK for dry-run-clean fixes): GOV_MONEY's Title 18 cite now also matches a section list that includes 666 ("Title 18, United States Code, Sections 371, 666(a)(1)(A), and 666(a)(1)(B)"); before, only "Section 666" alone matched, so the E.D. La. Dec 6 Orleans Parish Sheriff's Office DOJ-grant theft release was blocked (charge wording "theft and bribery concerning a program receiving federal funds" is also outside the older phrase list). Same approved 18 U.S.C. 666 class (Krennic 2026-12-01). Tests: scripts/harvest-rules-1207.test.mjs (261/261).
 - Dry run old vs new ingest over 2,716 saved DOJ API releases, all seeds and 1,003 live rows: only flips are the OPSO release/seeds (AREION BANKS, Kenneth Lawson) and the Cerda glitch row below.

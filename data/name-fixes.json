@@ -15,6 +15,11 @@
       "id": "harvest-https-www-justice-gov-usao-or-pr-us-attorneys-of-3a3c4fd19f",
       "name": "Operation NO DOZE",
       "reason": "Headline verb glued on ('Operation No Doze Launches'). SBA OIG names it 'Operation NO DOZE'."
+    },
+    {
+      "id": "harvest-https-www-justice-gov-usao-ndtx-pr-former-operat-9f3f416543",
+      "name": "SOH of Texas, Samson Liu, PLLC",
+      "reason": "Name glitch: parser kept only the entity suffix 'PLLC'. Release: 'SOH of Texas, Samson Liu, PLLC (\"SOH Dental\")'."
     }
   ]
 }

@@ -4476,6 +4476,42 @@
       "seat": "usao-wdmo",
       "schemeKey": "wdmo-aca-enrollment-730m",
       "usdAlleged": 730000000
+    },
+    {
+      "date": "2026-12-08",
+      "link": "https://www.justice.gov/opa/pr/arizona-tax-preparer-sentenced-filing-false-tax-returns-part-nationwide-abusive-trust-tax",
+      "title": "Arizona Tax Preparer Sentenced for Filing False Tax Returns as Part of a Nationwide Abusive-Trust Tax Shelter Scheme",
+      "stage": "Sentenced",
+      "teaser": "A 75-year-old Arizona tax preparer was sentenced today to 27 months in prison for preparing tax returns for clients of his tax preparation business that substantially understated their income and tax liability.   According to court documents and statements made in court, from 2017 to 2023, Kent Ellsworth operated Ellsworth Stauffer P.C., a tax return preparation business. During that time, Ellsworth participated in a scheme to defraud the IRS that involved the promotion, sale, and implementation, of a fraudulent tax shelter. Ellsworth intentionally caused more than $60 million in income to be fraudulently sheltered from the IRS, which resulted in a tax loss to the IRS of approximately $17 million. Ellsworth was paid fees for preparing the returns by the clients participating in the tax shelter. On May 20, 2024, Ellsworth pleaded guilty to two counts of assisting in the preparation of false tax returns.",
+      "names": [
+        "Kent Ellsworth"
+      ],
+      "places": {
+        "Kent Ellsworth": {
+          "city": "Arizona"
+        }
+      },
+      "schemeKey": "opa-ellsworth-abusive-trust-tax-shelter",
+      "usdAlleged": 17000000
+    },
+    {
+      "date": "2026-12-08",
+      "link": "https://www.justice.gov/usao-me/pr/false-claims-act-lawsuit-filed-against-portland-man-fraudulently-obtaining-pandemic",
+      "title": "False Claims Act Lawsuit Filed Against Portland Man for Fraudulently Obtaining Pandemic Relief Funds",
+      "stage": "Civil complaint (allegations only, no determination of liability)",
+      "teaser": "PORTLAND, Maine: On December 7, the U.S. Attorney’s office filed a lawsuit against a Portland man alleging he fraudulently applied for and received CARES Act pandemic relief funds. The United States filed a complaint against Samuel Yehdego in the U.S. District Court for the District of Maine. As alleged in the complaint, Yehdego fraudulently applied for and received a Paycheck Protection Program (“PPP”) loan in the amount of $20,833 in April 2021, and then fraudulently applied for and received forgiveness of the loan. The claim asserted against Yehdego is an allegation only. There has been no determination of liability.",
+      "names": [
+        "Samuel Yehdego"
+      ],
+      "places": {
+        "Samuel Yehdego": {
+          "city": "Portland, ME",
+          "lat": 43.6591,
+          "lon": -70.2568
+        }
+      },
+      "schemeKey": "me-yehdego-ppp-fca-complaint",
+      "usdAlleged": 20833
     }
   ]
 }
