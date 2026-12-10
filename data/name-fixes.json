@@ -20,6 +20,21 @@
       "id": "harvest-https-www-justice-gov-usao-ndtx-pr-former-operat-9f3f416543",
       "name": "SOH of Texas, Samson Liu, PLLC",
       "reason": "Name glitch: parser kept only the entity suffix 'PLLC'. Release: 'SOH of Texas, Samson Liu, PLLC (\"SOH Dental\")'."
+    },
+    {
+      "id": "harvest-https-www-justice-gov-usao-edwi-pr-milwaukee-wom-c4f5d5ee1a",
+      "name": "Tina Chang",
+      "reason": "Name glitch: parser kept the company 'SysLogic, Inc.'. E.D. Wis. Dec 8 indictment charges Tina Chang, owner and CEO of SysLogic, Inc."
+    },
+    {
+      "id": "harvest-https-www-justice-gov-usao-mdga-pr-former-georgi-10589a8616",
+      "name": "Himanshubhai Pravinkumar Barot",
+      "reason": "Boilerplate stuck to name ('Codefendant Himanshubhai Pravinkumar Barot'). M.D. Ga. Dec 9 release names him 'Himanshubhai Pravinkumar Barot'."
+    },
+    {
+      "id": "harvest-https-www-vaoig-gov-investigative-updates-fded02df59",
+      "name": "Darryl Lamont Young",
+      "reason": "Boilerplate stuck to name ('Teaser Content Darryl Lamont Young'). VA OIG investigative-updates page names 'Darryl Lamont Young'."
     }
   ]
 }

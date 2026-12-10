@@ -1,3 +1,10 @@
+## 2026-12-09 (evening) daily missed-cases check (covers Tue Dec 8 evening through Wed Dec 9)
+- Seeded (data/seed-releases.json): Schmalz Inc. (E.D.N.C. Dec 9, civil PPP settlement, more than $1.5 million, allegations only, Raleigh NC); Terrance Hart (D.N.J. Dec 9, sentenced 48 months, wire fraud, stolen United States Treasury checks, Garfield NJ); Tamara Brusewitz (ICE Dec 9, charged, "a Canadian national, on a federal charge of voting by an alien", Port Huron MI, voting=true).
+- Cleanup (standing OK Nov 24): name-fixes.json renames "SysLogic, Inc." to Tina Chang (E.D. Wis. employment-tax indictment charges Tina Chang, owner of SysLogic); "Codefendant Himanshubhai Pravinkumar Barot" to Himanshubhai Pravinkumar Barot; "Teaser Content Darryl Lamont Young" to Darryl Lamont Young. Ids unchanged.
+- Dry run (local harvest): 1031 -> 1034 rows, only the 3 seeds added and those 3 renames. Tests 261/261.
+- Already listed: Massey, Gelzer, Khandavi, Nihar Patel, Gutierrez/Wilson PPP, SysLogic/Tina Chang, Feeding Our Future Alishire, DESHAVONNA JASMINE. Skipped private-victim fraud with no non-citizen wording: Texas elder/gold-bar seven, Erie wire fraud, Seymour wholesale food, Kershaw travel agent, investment adviser, fund manager.
+- No rule change.
+
 ## 2026-12-08 (evening) daily missed-cases check (covers Mon Dec 7 evening through Tue Dec 8)
 - Seeded (data/seed-releases.json): Kent Ellsworth (OPA Dec 8, Sentenced, abusive-trust tax shelter, scheme to defraud the IRS, ~$17M tax loss, Arizona -> Phoenix, AZ pin); Samuel Yehdego (D. Me. Dec 8, civil FCA/FIRREA complaint filed, PPP loan $20,833, Portland ME; same class as the live "DOJ Sues" Capstone Diagnostics row).
 - Cleanup (standing OK Nov 24): name-fixes.json renames the glitch row "PLLC" (N.D. Tex. Dec 8 SOH Dental Medicaid kickback FCA settlement) to "SOH of Texas, Samson Liu, PLLC" as the release prints it; id unchanged.

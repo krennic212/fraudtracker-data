@@ -4512,6 +4512,64 @@
       },
       "schemeKey": "me-yehdego-ppp-fca-complaint",
       "usdAlleged": 20833
+    },
+    {
+      "date": "2026-12-09",
+      "link": "https://www.justice.gov/usao-ednc/pr/doj-recovers-more-15-million-after-schmalz-inc-allegedly-exploited-pandemic-relief",
+      "title": "DOJ Recovers More Than $1.5 Million After Schmalz Inc. Allegedly Exploited Pandemic Relief Program",
+      "stage": "Civil settlement (allegations only, no determination of liability)",
+      "teaser": "RALEIGH, N.C. - Schmalz Inc. agreed to pay more than $1.5 million to the United States to resolve allegedly false claims for payments under Paycheck Protection Program (PPP) loans and loan forgiveness. The settlement arises from allegations that Schmalz Inc. knowingly misrepresented the number of its employees and affiliated personnel and unlawfully sought and obtained PPP loan funds and loan forgiveness. The civil claims resolved by settlement here are allegations only. There has been no judicial determination or admission of liability. Schmalz denies the allegations.",
+      "names": [
+        "Schmalz Inc."
+      ],
+      "places": {
+        "Schmalz Inc.": {
+          "city": "Raleigh, NC",
+          "lat": 35.78,
+          "lon": -78.64
+        }
+      },
+      "schemeKey": "ednc-schmalz-ppp-settlement"
+    },
+    {
+      "date": "2026-12-09",
+      "link": "https://www.justice.gov/usao-nj/pr/new-jersey-man-sentenced-fraudulently-obtaining-more-250000",
+      "title": "New Jersey Man Sentenced for Fraudulently Obtaining More than $250,000",
+      "stage": "Sentenced",
+      "teaser": "NEWARK, N.J. – A New York man was sentenced today to 48 months’ imprisonment for fraudulently obtaining more than $250,000. Terrance Hart, 47, of Garfield, New Jersey, previously pleaded guilty before United States District Court Judge Stanley R. Chesler on May 20, 2026, to an Information charging him with wire fraud and aggravated identity theft. Hart opened or caused others to fraudulently open various bank accounts in the names of other individuals or entities, but that were actually under his control. Hart then deposited or caused others to deposit fraudulently obtained funds, including stolen United States Treasury checks, into the bank accounts.",
+      "names": [
+        "Terrance Hart"
+      ],
+      "places": {
+        "Terrance Hart": {
+          "city": "Garfield, NJ",
+          "lat": 40.8815,
+          "lon": -74.1132
+        }
+      },
+      "schemeKey": "nj-terrance-hart-treasury-checks"
+    },
+    {
+      "date": "2026-12-09",
+      "link": "https://www.ice.gov/news/releases/ice-hsi-chicago-arrests-canadian-national-illegal-voting",
+      "title": "ICE HSI Chicago arrests Canadian national for illegal voting",
+      "stage": "Charged",
+      "teaser": "CHICAGO — On Nov. 29 HSI Chicago reported the arrest of Tamara Brusewitz, a Canadian national, on a federal charge of voting by an alien. The charge stems from an arrest warrant issued by the Federal District Court for the Eastern District of Wisconsin on or about Oct. 26. Brusewitz is believed to have voted in the Nov. 2024 general election. On Nov. 29, U.S. Customs and Border Protection encountered Brusewitz at the Blue Water Bridge Port of Entry in Port Huron, Michigan.",
+      "names": [
+        "Tamara Brusewitz"
+      ],
+      "voting": true,
+      "nationality": {
+        "Tamara Brusewitz": "a Canadian national"
+      },
+      "places": {
+        "Tamara Brusewitz": {
+          "city": "Port Huron, MI",
+          "lat": 42.9958,
+          "lon": -82.4599
+        }
+      },
+      "schemeKey": "ice-brusewitz-voting-by-alien"
     }
   ]
 }

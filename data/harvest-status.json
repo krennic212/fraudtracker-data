@@ -1,17 +1,12 @@
 {
-  "checkedAt": 1796859216396,
+  "checkedAt": 1796862028276,
   "added": [
-    "Mark David Massey",
-    "Hallum Gelzer",
-    "Chirag Khandavi",
-    "Nihar Patel",
-    "Kimberly Cotto",
-    "Codefendant Himanshubhai Pravinkumar Barot",
-    "Liban Yasin Alishire",
-    "Teaser Content Darryl Lamont Young"
+    "Schmalz Inc.",
+    "Terrance Hart",
+    "Tamara Brusewitz"
   ],
   "enriched": [],
   "laterStages": [],
-  "scanned": 1141,
+  "scanned": 1143,
   "note": "Hourly: justice.gov + seed releases + Invasion Update official voting rows + USDA + HHS/SBA/SSA/IRS/DOL/VA OIG + Idaho AG Medicaid-fraud newsroom + state election-crime newsrooms (AGs, FDLE, SOS; voting releases only) + verified news that cites an official charging paper. Headline-only rows dropped. Named people and named operations kept."
 }
