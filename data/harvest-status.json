@@ -1,11 +1,18 @@
 {
-  "checkedAt": 1796945738582,
+  "checkedAt": 1796949350427,
   "added": [
-    "Alicia Hiller",
-    "Dana Williamson"
+    "Creaghan Harry",
+    "Angela Marie Hogan",
+    "John “Herm” Suplizio",
+    "Trinity Schmitz",
+    "Janet Theus",
+    "Dailen Spears",
+    "Erica Abson Robins",
+    "Ronald Lee Robins",
+    "Diane Clarise Theus"
   ],
   "enriched": [],
   "laterStages": [],
-  "scanned": 1131,
+  "scanned": 1137,
   "note": "Hourly: justice.gov + seed releases + Invasion Update official voting rows + USDA + HHS/SBA/SSA/IRS/DOL/VA OIG + Idaho AG Medicaid-fraud newsroom + state election-crime newsrooms (AGs, FDLE, SOS; voting releases only) + verified news that cites an official charging paper. Headline-only rows dropped. Named people and named operations kept."
 }
