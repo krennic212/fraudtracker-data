@@ -4570,6 +4570,46 @@
         }
       },
       "schemeKey": "ice-brusewitz-voting-by-alien"
+    },
+    {
+      "date": "2026-12-10",
+      "link": "https://www.justice.gov/opa/pr/telemedicine-company-owner-convicted-784m-medicare-fraud-durable-medicine-equipment-scheme",
+      "title": "Telemedicine Company Owner Convicted of $784M Medicare Fraud for Durable Medicine Equipment Scheme",
+      "stage": "Convicted",
+      "teaser": "A federal jury in the District of New Jersey yesterday convicted a Florida man who owned a telemedicine company for his role in a fraud scheme that took advantage of elderly and disabled Americans by using foreign call centers to convince them to accept orthotic braces that they did not want or need, for which Medicare was billed over $784 million. “Creaghan Harry was an architect of one of the largest and most blatant telemedicine fraud schemes this country has seen,” The jury convicted Harry of conspiracy to commit health care fraud, conspiracy to defraud the United States and receive kickbacks, four counts of soliciting and receiving kickbacks, and money laundering conspiracy.",
+      "names": [
+        "Creaghan Harry"
+      ],
+      "schemeKey": "opa-creaghan-harry-784m-medicare"
+    },
+    {
+      "date": "2026-12-10",
+      "link": "https://www.justice.gov/usao-mdfl/pr/punta-gorda-woman-indicted-stealing-federally-funded-nonprofit",
+      "title": "Punta Gorda Woman Indicted for Stealing from Federally Funded Nonprofit",
+      "stage": "Charged",
+      "teaser": "Fort Myers, Florida – Angela Marie Hogan (55, Punta Gorda) has been charged by indictment with theft from a program receiving federal funds. If convicted, she faces a maximum penalty of 10 years in federal prison.",
+      "names": [
+        "Angela Marie Hogan"
+      ],
+      "places": {
+        "Angela Marie Hogan": {
+          "city": "Punta Gorda, FL",
+          "lat": 26.9298,
+          "lon": -82.0454
+        }
+      },
+      "schemeKey": "mdfl-angela-marie-hogan-666"
+    },
+    {
+      "date": "2026-12-10",
+      "link": "https://www.justice.gov/usao-wdpa/pr/former-dubois-city-manager-sentenced-prison-embezzling-and-laundering-15-million-city",
+      "title": "Former DuBois City Manager Sentenced to Prison for Embezzling and Laundering of $1.5 Million from City Funds",
+      "stage": "Sentenced",
+      "teaser": "JOHNSTOWN, Pa. – A former City Manager for the City of DuBois has been sentenced in federal court to 27 months in prison, to be followed by three years of supervised release, and ordered to pay restitution of $500,000 (in addition to approximately $93,000 in seized cash that was already returned to the city) on his conviction of theft of federal program funds and money laundering, United States Attorney Troy Rivetti announced today. United States District Judge Stephanie L. Haines imposed the sentence on John “Herm” Suplizio, 66, also remanding Suplizio to custody immediately following the sentencing hearing. According to information presented to the Court, from in and around May 2008 to in and around March 2022, Suplizio, as City Manager, embezzled over $1.5 million owned by the city, which received federal assistance through grants, subsidies, loans, guarantees, insurance, and other forms in each of the calendar years over which the crimes were committed. “Serving in a position of public trust does not come with a license for using public funds to build a lavish personal life.”",
+      "names": [
+        "John “Herm” Suplizio"
+      ],
+      "schemeKey": "wdpa-suplizio-federal-program-theft"
     }
   ]
 }

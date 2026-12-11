@@ -845,9 +845,27 @@ export function programText(text) {
 }
 
 const THREAT_TITLE = /\bthreat(?:en(?:s|ed|ing)?|s)?\b|\bswatting\b|\bstalking\b|\bextortion(?:ate)? threats?/i;
+// 2026-12-10 (daily missed-cases check, standing OK for dry-run-clean rule fixes): generic "health care fraud" /
+// "healthcare fraud" in KEEP also matched a case whose only victim is a private insurer (Samuel Gallman, D.S.C.
+// Dec 10, 2026: false prescription claims to BlueCross BlueShield of South Carolina, no government program named).
+// Private-victim fraud is on the ledger only when the release states non-citizen status (Krennic 2026-10-20), and
+// earlier runs skipped private-insurer cases (Katrenia Harris; Young/Phipps; Moore/Mladinich). When the generic
+// health-care-fraud term is the ONLY program signal and the release names a private insurer as the victim, the
+// release is not a government program; the private-victim non-citizen path in ingest() still applies.
+const HC_GENERIC = /health[ -]?care fraud/i;
+const PRIVATE_INSURER =
+  /\b(?:blue ?cross|blue ?shield|aetna|cigna|unitedhealth(?:care)?|humana|anthem|kaiser permanente|private (?:health )?insur(?:er|ers|ance)(?: compan(?:y|ies))?|health insurance compan(?:y|ies))\b/i;
+export function privateInsurerOnly(blob) {
+  const b = String(blob || "");
+  if (!PRIVATE_INSURER.test(b)) return false;
+  const rest = b.replace(HC_GENERIC, " ");
+  return !KEEP.test(rest) && !govMoney("", rest);
+}
+
 export function keepBlob(title, teaser) {
   const blob = `${title} ${programText(teaser || "")}`;
   if (isServicememberRightsCase(blob)) return false;
+  if (privateInsurerOnly(blob)) return false;
   if (
     /enticement of a minor|child (porn|sex|exploit|predator)|sexual (abus|exploit|assault)|rape\b/i.test(
       blob,
