@@ -25942,5 +25942,29 @@
     "presence": "not_stated",
     "scheme": "Shakur Abdinur Abdisalam",
     "schemeId": "harvest-https-www-justice-gov-usao-mn-pr-four-defendants-26706f0be9"
+  },
+  {
+    "name": "Teaser Content Kimberly Cotto",
+    "city": "Houston, TX",
+    "crime": "Criminal Investigative Updates",
+    "usa": "Criminal Investigative Updates",
+    "foreign": "Not stated in post",
+    "picked": "12/9/2026",
+    "entered": "Amount not stated",
+    "office": "VAOIG",
+    "id": "harvest-https-www-vaoig-gov-investigative-updates-d996c6d29c",
+    "when": "2026-12-09",
+    "text": "Criminal Investigative Updates. As posted for this defendant: Teaser Content Kimberly Cotto, of Enfield, New Hampshire, was sentenced to time served, followed by a three-year term of supervised release, a $5,000 fine, and an order that Cotto’s New Hampshire nursing license be forfeited. Cotto pleaded guilty to tampering with and diverting medications meant for patients at the VA Hospital in White River Junction, Vermont. Court records reveal that Cotto, a former nurse in the psychiatric ward, diverted drugs prescribed to her patients for her own use. Cotto concealed her activities for seven months, and during that time, patients failed to receive medications due to her diversion and obfuscation efforts. The VA OIG investigated this case with the VA Pol Criminal Investigative Updates | Department of Veterans Affairs OIG Skip to main content Department of Veterans Affairs Office of Inspector General Menu Reports Reports Recommendations Data Dashboard Monthly Highlights Semiannual Report to Congress Criminal Investigative Updates Fraud and Crime Fraud Prevention and Oversight Work Crime Alerts and Fraud Resources Fraud Watch Publications Hotline OIG Hotline Hotline Frequently Asked Questions Whistleblower Protection Program Other Helplines FAR Reporting Instructions Congressional Relations Statements to Congress Semiannual Report to Congress Videos and Podcasts Videos Podcasts Media Submit a Media Inquiry OIG Press Releases In the News About Mission, Vision, and Values Cheryl L. Mason - Inspector General About the OIG Major Management Chall Source: official VA OIG press. Charges are allegations unless the page says convicted or a guilty plea. Presence not stated unless the page says so.",
+    "photo": "",
+    "via": "VA OIG press",
+    "sourceUrl": "https://www.vaoig.gov/investigative-updates",
+    "voting": false,
+    "origin": "Federal program (see release)",
+    "confirmedBy": "DOJ",
+    "lat": 29.7604,
+    "lon": -95.3698,
+    "presence": "not_stated",
+    "scheme": "Teaser Content Kimberly Cotto",
+    "schemeId": "harvest-https-www-vaoig-gov-investigative-updates-c0b7a3f2ad"
   }
 ]
