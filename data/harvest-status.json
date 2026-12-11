@@ -1,10 +1,13 @@
 {
-  "checkedAt": 1797003068500,
+  "checkedAt": 1797013632550,
   "added": [
-    "Azera Temia White"
+    "Aisha Hassan Hussein",
+    "Sahra Sharif Osman",
+    "Suleman Yusuf Mohamed",
+    "Shakur Abdinur Abdisalam"
   ],
   "enriched": [],
   "laterStages": [],
-  "scanned": 1129,
+  "scanned": 1134,
   "note": "Hourly: justice.gov + seed releases + Invasion Update official voting rows + USDA + HHS/SBA/SSA/IRS/DOL/VA OIG + Idaho AG Medicaid-fraud newsroom + state election-crime newsrooms (AGs, FDLE, SOS; voting releases only) + verified news that cites an official charging paper. Headline-only rows dropped. Named people and named operations kept."
 }
