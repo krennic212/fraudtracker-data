@@ -25822,5 +25822,29 @@
     "presence": "not_stated",
     "scheme": "Diane Clarise Theus",
     "schemeId": "harvest-https-www-justice-gov-usao-cdca-pr-lancaster-wom-f33c66f153"
+  },
+  {
+    "name": "Azera Temia White",
+    "city": "Alexandria, VA",
+    "crime": "Hampton woman sentenced to nine years in prison for two armed robberies of the same store",
+    "usa": "Hampton woman sentenced to nine years in prison for two armed robberies of the same store",
+    "foreign": "Not stated in post",
+    "picked": "12/11/2026",
+    "entered": "Amount not stated",
+    "office": "TheJusticeDept",
+    "id": "harvest-https-www-justice-gov-usao-edva-pr-hampton-woman-fe7f75a59d",
+    "when": "2026-12-11",
+    "text": "Hampton woman sentenced to nine years in prison for two armed robberies of the same store. NEWPORT NEWS, Va. – A Hampton woman was sentenced to nine years in prison after pleading guilty to Hobbs Act robbery and brandishing a firearm during a crime of violence. According to court documents, on Dec. 23, 2024, Azera Temia White entered the Stop and Buy wearing sunglasses and a mask. White brandished a firearm at a store employee and demanded money. The employee provided funds from the register to White, who fled the store on foot. On Oct. 21, 2025, White returned to the Stop and Buy wearing sunglasses and a mask. White brandished a firearm at the store owner and demanded money and a pack of Honey Bourbon Backwoods cigars, which the owner provided to her. White again fled the store on foot. Law enforcement identified White as a frequent customer of the Stop and Buy who had been pro Source: official Justice Department press. Charges are allegations unless the page says convicted or a guilty plea. Presence not stated unless the page says so.",
+    "photo": "",
+    "via": "DOJ press feed",
+    "sourceUrl": "https://www.justice.gov/usao-edva/pr/hampton-woman-sentenced-nine-years-prison-two-armed-robberies-same-store",
+    "voting": false,
+    "origin": "Federal program (see release)",
+    "confirmedBy": "DOJ",
+    "lat": 38.8048,
+    "lon": -77.0469,
+    "presence": "not_stated",
+    "scheme": "Azera Temia White",
+    "schemeId": "harvest-https-www-justice-gov-usao-edva-pr-hampton-woman-70d760627c"
   }
 ]
