@@ -4610,6 +4610,92 @@
         "John “Herm” Suplizio"
       ],
       "schemeKey": "wdpa-suplizio-federal-program-theft"
+    },
+    {
+      "date": "2026-12-11",
+      "link": "https://www.justice.gov/usao-ma/pr/former-irs-revenue-agent-convicted-filing-false-tax-returns",
+      "title": "Former IRS Revenue Agent Convicted of Filing False Tax Returns",
+      "stage": "Convicted",
+      "teaser": "BOSTON – A former Revenue Agent for the United States Internal Revenue Service (IRS) was convicted by a federal jury in Boston of filing false tax returns for three years. Ndeye Amy Thioub, 70, of Swampscott, was convicted on three counts of filing false tax returns and three counts of filing false tax returns as an employee of the United States. U.S. District Court Judge Allison D. Burroughs scheduled sentencing for Feb. 25, 2027.",
+      "names": [
+        "Ndeye Amy Thioub"
+      ],
+      "places": {
+        "Ndeye Amy Thioub": {
+          "city": "Swampscott, MA",
+          "lat": 42.4709,
+          "lon": -70.9176
+        }
+      },
+      "schemeKey": "ma-ndeye-amy-thioub-false-tax-returns"
+    },
+    {
+      "date": "2026-12-11",
+      "link": "https://www.justice.gov/usao-cdca/pr/smart-rings-ceo-sentenced-7-years-federal-prison-ponzi-scheme-duped-investors-lulled",
+      "title": "‘Smart Rings’ CEO Sentenced to 7 Years in Federal Prison for Ponzi Scheme that Duped Investors Lulled by False Terminal Cancer Claims",
+      "stage": "Sentenced",
+      "teaser": "SANTA ANA, California – The CEO of a wearable technology company has been sentenced to 84 months in federal prison for running a near-$2 million Ponzi scheme by duping investors through lies that she owned “smart rings” patents that rightfully belonged to her former employer, lulling aggrieved victim-investors by lying that she had terminal cancer, and for fraudulently obtaining a $150,000 COVID-19 pandemic business-relief loan, the Justice Department announced today. Michelle Bisnoff, 60, a.k.a. “Michelle Angeline Silverstein” and “Shelly Silverstein,” of Boca Raton, Florida, and who formerly resided in Pacific Palisades and Santa Barbara, was sentenced on Thursday by United States District Judge Mónica Ramírez Almadani, who also ordered her to pay $1,419,525 in restitution. At the conclusion of a seven-day trial, a jury on September 24 found Bisnoff guilty of six counts of securities fraud, six counts of wire fraud, two counts of money laundering, one count of wire fraud in connection with a COVID-relief loan, and one count of aggravated identity theft.",
+      "names": [
+        "Michelle Bisnoff"
+      ],
+      "schemeKey": "cdca-michelle-bisnoff-smart-rings-ponzi-covid-loan"
+    },
+    {
+      "date": "2026-12-11",
+      "link": "https://www.justice.gov/usao-wdmo/pr/pleasant-valley-woman-pleads-guilty-defrauding-three-government-programs",
+      "title": "Pleasant Valley Woman Pleads Guilty to Defrauding Three Government Programs",
+      "stage": "Pleaded guilty",
+      "teaser": "KANSAS CITY, Mo. – A Pleasant Valley, Mo., woman pleaded guilty to one count of stealing government money for defrauding three separate federal government programs of over $100,000 in a five-year period. This is one of many federal fraud cases pursued under the leadership of President Donald Trump and through the establishment of the Task Force to Eliminate Fraud. Laura Ortiz, 44, received government benefits from the Social Security Administration (SSA), the United States Department of Agriculture (USDA), and the Department of Housing and Urban Development (HUD) she was not entitled to for the period of August 2020 through July 2025. In August 2020, Ortiz’ mother passed away but her SSA retirement benefits continued to be paid each month. Ortiz transferred those monthly benefits to her own personal checking account and spent those funds on herself. In total, Ortiz received and spent $61,621.00 in benefits. For several months during the period of October 2020 through October 2024, Ortiz applied for and received Supplemental Nutrition Assistance Program (SNAP) funds.",
+      "names": [
+        "Laura Ortiz"
+      ],
+      "places": {
+        "Laura Ortiz": {
+          "city": "Pleasant Valley, MO",
+          "lat": 39.2161,
+          "lon": -94.4836
+        }
+      },
+      "schemeKey": "wdmo-laura-ortiz-ssa-snap-hud"
+    },
+    {
+      "date": "2026-12-11",
+      "link": "https://www.justice.gov/usao-mdfl/pr/tampa-resident-pleads-guilty-covid-19-loan-fraud-charges",
+      "title": "Tampa Resident Pleads Guilty to COVID-19 Loan Fraud Charges",
+      "stage": "Pleaded guilty",
+      "teaser": "Tampa, FL – Nelson Devalle (56, Tampa) has pleaded guilty to two counts of wire fraud. He faces a maximum penalty of 30 years in federal prison on each count. Devalle has agreed to forfeit $169,222, the proceeds of the charged criminal conduct. A sentencing date has not yet been set. United States Attorney Gregory W. Kehoe made the announcement. According to the plea agreement, between April 2020 and March 2021, Devalle engaged in a wire fraud scheme to fraudulently obtain COVID-19 pandemic Paycheck Protection Program (PPP) loans for himself and an Economic Injury Disaster Loan (EIDL) for his company from the U.S. Small Business Administration (SBA).",
+      "names": [
+        "Nelson Devalle"
+      ],
+      "places": {
+        "Nelson Devalle": {
+          "city": "Tampa, FL",
+          "lat": 27.9506,
+          "lon": -82.4572
+        }
+      },
+      "schemeKey": "mdfl-nelson-devalle-ppp-eidl"
+    },
+    {
+      "date": "2026-12-10",
+      "link": "https://www.justice.gov/usao-ndin/pr/eighth-honduran-national-sentenced-his-role-multi-state-bank-fraud-conspiracy",
+      "title": "Eighth Honduran National Sentenced for His Role in a Multi-State Bank Fraud Conspiracy",
+      "stage": "Sentenced",
+      "teaser": "HAMMOND, Indiana – Wilmer Martinez Varela, 23 years old, a citizen of Honduras unlawfully present in the United States, was sentenced by the United States District Court Judge Philip P. Simon after pleading guilty to two counts of conspiracy to commit bank fraud, announced United States Attorney Adam L. Mildred. Martinez Varela was sentenced to 21 months in prison followed by 1 year of supervised release, forfeiture of $7,120 and ordered to pay $533,043 in restitution to the victims of his crimes. According to court documents, Martinez Varela participated in a Houston-based check fraud organization that recruited illegal aliens to cash fraudulent payroll checks at financial institutions throughout the United States.",
+      "names": [
+        "Wilmer Martinez Varela"
+      ],
+      "places": {
+        "Wilmer Martinez Varela": {
+          "city": "Hammond, IN",
+          "lat": 41.5834,
+          "lon": -87.5
+        }
+      },
+      "schemeKey": "ndin-houston-check-fraud-honduran-nationals",
+      "nationality": {
+        "Wilmer Martinez Varela": "a citizen of Honduras unlawfully present in the United States"
+      }
     }
   ]
 }

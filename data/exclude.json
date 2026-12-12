@@ -273,6 +273,14 @@
       "match": "person",
       "reason": "Name glitch / duplicate cleanup (Krennic standing OK 2026-11-24): job title parsed as a name from the release's lead sentence ('A former United States Border Patrol Agent was sentenced'); same person and case as the kept row Ramon Heriberto Cerda Jr. Person-scoped so Cerda stays listed.",
       "decided": "Tech 2026-12-07 under Krennic standing OK 2026-11-24"
+    },
+    {
+      "sourceUrl": "https://www.vaoig.gov/investigative-updates",
+      "id": "harvest-https-www-vaoig-gov-investigative-updates-d996c6d29c",
+      "name": "Teaser Content Kimberly Cotto",
+      "match": "person",
+      "reason": "Name glitch / duplicate cleanup (Krennic standing OK 2026-11-24): VA OIG investigative-updates page prefix 'Teaser Content' parsed into the name; same person and case as the kept DOJ row Kimberly Cotto (usao-vt Dec 9, former VA nurse, diverted medications). Person-scoped so other VA OIG rows stay.",
+      "decided": "Tech 2026-12-11 under Krennic standing OK 2026-11-24"
     }
   ]
 }
