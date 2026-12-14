@@ -26068,5 +26068,29 @@
     "schemeId": "harvest-https-www-justice-gov-usao-ndin-pr-eighth-hondur-0732feeda1-ndin-houston-check-fraud-honduran-nationals",
     "nationality": "a citizen of Honduras unlawfully present in the United States",
     "stage": "Sentenced"
+  },
+  {
+    "name": "Lilit Gagikovna Baltaian",
+    "city": "Los Angeles, CA",
+    "crime": "Fugitive Physician Extradited from Spain to Serve Sentence for Medicare Fraud Scheme",
+    "usa": "Fugitive Physician Extradited from Spain to Serve Sentence for Medicare Fraud Scheme",
+    "foreign": "Not stated in post",
+    "picked": "12/14/2026",
+    "entered": "Amount not stated",
+    "office": "TheJusticeDept",
+    "id": "harvest-https-www-justice-gov-opa-pr-fugitive-physician--ec06039d8d",
+    "when": "2026-12-14",
+    "text": "Fugitive Physician Extradited from Spain to Serve Sentence for Medicare Fraud Scheme. Lilit Gagikovna Baltaian, 61, a California physician who spent two years as a fugitive in Spain after pleading guilty to a health care fraud scheme, was extradited to the United States, made her initial appearance in Los Angeles federal court on Friday, where she was detained. Source: official Justice Department press. Charges are allegations unless the page says convicted or a guilty plea. Presence not stated unless the page says so.",
+    "photo": "",
+    "via": "DOJ press feed",
+    "sourceUrl": "https://www.justice.gov/opa/pr/fugitive-physician-extradited-spain-serve-sentence-medicare-fraud-scheme",
+    "voting": false,
+    "origin": "Medicare / Medicaid",
+    "confirmedBy": "DOJ",
+    "lat": 34.0522,
+    "lon": -118.2437,
+    "presence": "not_stated",
+    "scheme": "Lilit Gagikovna Baltaian",
+    "schemeId": "harvest-https-www-justice-gov-opa-pr-fugitive-physician--003ca3eace"
   }
 ]
