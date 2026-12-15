@@ -4696,6 +4696,41 @@
       "nationality": {
         "Wilmer Martinez Varela": "a citizen of Honduras unlawfully present in the United States"
       }
+    },
+    {
+      "date": "2026-12-14",
+      "link": "https://www.justice.gov/usao-sdny/pr/three-postal-employees-and-two-other-individuals-charged-27-million-treasury-check",
+      "title": "Three Postal Employees And Two Other Individuals Charged In $2.7 Million Treasury Check Fraud Scheme",
+      "stage": "Charged",
+      "teaser": "United States Attorney for the Southern District of New York, Jamie McDonald, announced today that KEVIN SALOMON, a/k/a “Wayne Johnson,” JARITZA DEJESUS, LYNNEA WELLS, ABU KAMAL, and ERIN DAVIS LEE have been charged for their roles in a scheme to obtain, process, and cash stolen Treasury checks at a U.S. Post Office in the Bronx, New York. In total, the defendants unlawfully presented, processed, and cashed approximately 1,429 stolen Treasury checks, totaling over $2.7 million in value. SALOMON, 41, of Queens, New York; DEJESUS, 42, of Staten Island, New York; WELLS, 42, of the Bronx, New York; KAMAL, 41, of the Bronx, New York; and LEE, 36, of the Bronx, New York, each are charged with one count of conspiracy to steal government funds, one count of theft of government funds, one count of forging endorsements on Treasury checks, and aggravated identity theft.",
+      "names": [
+        "JARITZA DEJESUS",
+        "LYNNEA WELLS",
+        "ABU KAMAL",
+        "ERIN DAVIS LEE"
+      ],
+      "places": {
+        "JARITZA DEJESUS": {
+          "city": "Staten Island, NY",
+          "lat": 40.5795,
+          "lon": -74.1502
+        },
+        "LYNNEA WELLS": {
+          "city": "Bronx, NY",
+          "lat": 40.8448,
+          "lon": -73.8648
+        },
+        "ABU KAMAL": {
+          "city": "Bronx, NY",
+          "lat": 40.8448,
+          "lon": -73.8648
+        },
+        "ERIN DAVIS LEE": {
+          "city": "Bronx, NY",
+          "lat": 40.8448,
+          "lon": -73.8648
+        }
+      }
     }
   ]
 }
