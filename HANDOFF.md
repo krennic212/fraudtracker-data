@@ -1,3 +1,7 @@
+## 2026-12-15 exclusion: Azera Temia White (Krennic: "Yes, exclude it", Dec 15 10:12 AM CT via Rex)
+- Excluded Azera Temia White (E.D. Va. Dec 11, Hobbs Act armed robbery of a store, not fraud) from the Dec 11 harvest; approved by Krennic Dec 15. Whole-release entry (sourceUrl + id) in data/exclude.json so the harvest never re-ingests it; row removed from data/harvest.json, meta re-stamped. Commit 25efaf3.
+- Dry run (loadExclude old vs new over current harvest.json): 1073 -> 1072, only harvest-https-www-justice-gov-usao-edva-pr-hampton-woman-fe7f75a59d removed. Tests 264/264. ledger-id OK. No rule change. Pages redeployed via workflow_dispatch run 49586545588.
+
 ## 2026-12-14 (evening) daily missed-cases check (covers Fri Dec 11 evening through Mon Dec 14)
 - Seeded (data/seed-releases.json): JARITZA DEJESUS, LYNNEA WELLS, ABU KAMAL, ERIN DAVIS LEE (S.D.N.Y. Dec 14, Charged, $2.7M stolen Treasury check scheme at a Bronx post office, conspiracy to steal government funds / theft of government funds). The hourly harvest only took the first name (KEVIN SALOMON) from the list sentence; the seed has no schemeKey so all five share Salomon's schemeId. Names kept in the release's capitals to match the live Salomon row.
 - Dry run: seed pass over the current harvest.json adds exactly those 4 rows, changes no existing row. Tests 264/264. No rule change.
