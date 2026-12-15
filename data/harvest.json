@@ -26433,5 +26433,29 @@
     "scheme": "ERIN DAVIS LEE",
     "schemeId": "harvest-https-www-justice-gov-usao-sdny-pr-three-postal--4cde258365",
     "stage": "Charged"
+  },
+  {
+    "name": "City Clerk",
+    "city": "Macon, GA",
+    "crime": "Former Edison City Clerk Sentenced for Federal Program Fraud",
+    "usa": "Former Edison City Clerk Sentenced for Federal Program Fraud",
+    "foreign": "Not stated in post",
+    "picked": "12/14/2026",
+    "entered": "Amount not stated",
+    "office": "TheJusticeDept",
+    "id": "harvest-https-www-justice-gov-usao-mdga-pr-former-edison-870fe5ae4c",
+    "when": "2026-12-14",
+    "text": "Former Edison City Clerk Sentenced for Federal Program Fraud. ALBANY, Ga. – The former City Clerk of Edison, Georgia, was sentenced to prison and ordered to pay nearly $70,000 in restitution after admitting she misused taxpayer funds for personal expenses in a scheme uncovered through an FBI-led National Fraud Enforcement Division investigation. “Public officials are entrusted with taxpayer dollars, and that trust is violated when public funds are used for personal benefit,” said U.S. Attorney William R. “Will” Keyes. “Whether the loss is large or small, our office and our law enforcement partners will aggressively pursue allegations of fraud involving public funds and hold accountable those who misuse their positions for personal gain.” “Taxpayer dollars are meant to serve the public, not line the pockets of those entrusted to manage them. Fincher a Source: official Justice Department press. Charges are allegations unless the page says convicted or a guilty plea. Presence not stated unless the page says so.",
+    "photo": "",
+    "via": "DOJ press feed",
+    "sourceUrl": "https://www.justice.gov/usao-mdga/pr/former-edison-city-clerk-sentenced-federal-program-fraud",
+    "voting": false,
+    "origin": "Federal program (see release)",
+    "confirmedBy": "DOJ",
+    "lat": 32.8407,
+    "lon": -83.6324,
+    "presence": "not_stated",
+    "scheme": "City Clerk",
+    "schemeId": "harvest-https-www-justice-gov-usao-mdga-pr-former-edison-694dae5a5a"
   }
 ]

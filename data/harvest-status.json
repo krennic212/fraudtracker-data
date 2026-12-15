@@ -1,13 +1,10 @@
 {
-  "checkedAt": 1797293975790,
+  "checkedAt": 1797348927175,
   "added": [
-    "JARITZA DEJESUS",
-    "LYNNEA WELLS",
-    "ABU KAMAL",
-    "ERIN DAVIS LEE"
+    "City Clerk"
   ],
   "enriched": [],
   "laterStages": [],
-  "scanned": 1134,
+  "scanned": 1120,
   "note": "Hourly: justice.gov + seed releases + Invasion Update official voting rows + USDA + HHS/SBA/SSA/IRS/DOL/VA OIG + Idaho AG Medicaid-fraud newsroom + state election-crime newsrooms (AGs, FDLE, SOS; voting releases only) + verified news that cites an official charging paper. Headline-only rows dropped. Named people and named operations kept."
 }
