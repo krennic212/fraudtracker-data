@@ -288,6 +288,14 @@
       "name": "Azera Temia White",
       "reason": "Hobbs Act armed robbery of a store (two robberies of the Stop and Buy, Hampton VA), not fraud or a government program; out of scope (E.D. Va. Dec 11, added by the Dec 11 harvest)",
       "decided": "Krennic 2026-12-15"
+    },
+    {
+      "sourceUrl": "https://www.vaoig.gov/investigative-updates",
+      "id": "harvest-https-www-vaoig-gov-investigative-updates-3f798a1002",
+      "name": "Teaser Content Trinity Schmitz",
+      "match": "person",
+      "reason": "Name glitch / duplicate cleanup (Krennic standing OK 2026-11-24): VA OIG investigative-updates page prefix 'Teaser Content' parsed into the name; same person and case as the kept DOJ row Trinity Schmitz (usao-or Dec 10, Navy veteran, VA disability benefits fraud). Person-scoped so other VA OIG rows stay.",
+      "decided": "Tech 2026-12-15 under Krennic standing OK 2026-11-24"
     }
   ]
 }
