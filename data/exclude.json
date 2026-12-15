@@ -281,6 +281,13 @@
       "match": "person",
       "reason": "Name glitch / duplicate cleanup (Krennic standing OK 2026-11-24): VA OIG investigative-updates page prefix 'Teaser Content' parsed into the name; same person and case as the kept DOJ row Kimberly Cotto (usao-vt Dec 9, former VA nurse, diverted medications). Person-scoped so other VA OIG rows stay.",
       "decided": "Tech 2026-12-11 under Krennic standing OK 2026-11-24"
+    },
+    {
+      "sourceUrl": "https://www.justice.gov/usao-edva/pr/hampton-woman-sentenced-nine-years-prison-two-armed-robberies-same-store",
+      "id": "harvest-https-www-justice-gov-usao-edva-pr-hampton-woman-fe7f75a59d",
+      "name": "Azera Temia White",
+      "reason": "Hobbs Act armed robbery of a store (two robberies of the Stop and Buy, Hampton VA), not fraud or a government program; out of scope (E.D. Va. Dec 11, added by the Dec 11 harvest)",
+      "decided": "Krennic 2026-12-15"
     }
   ]
 }
