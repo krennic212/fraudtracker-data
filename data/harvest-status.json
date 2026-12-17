@@ -1,22 +1,11 @@
 {
-  "checkedAt": 1797532445782,
+  "checkedAt": 1797536513164,
   "added": [
-    "All Heart Pharmacy, Inc.",
-    "RSER Benbrook LLC",
-    "Axel Royal, LLC",
-    "Dempsey Spears",
-    "MEM Concessions, LLC",
-    "Harinder Singh",
-    "Harinder Singh Sanghera",
-    "William Scurlock Casselle Jr.",
-    "Mia Charity Brown",
-    "Monty Terraze Capri Fenner",
-    "Mohammad Usman Pirzada",
-    "Kwame Koryanske Tsiboe",
-    "Le Ivy LLC"
+    "Wayne Henry",
+    "Andrew Mahn"
   ],
   "enriched": [],
   "laterStages": [],
-  "scanned": 1153,
+  "scanned": 1150,
   "note": "Hourly: justice.gov + seed releases + Invasion Update official voting rows + USDA + HHS/SBA/SSA/IRS/DOL/VA OIG + Idaho AG Medicaid-fraud newsroom + state election-crime newsrooms (AGs, FDLE, SOS; voting releases only) + verified news that cites an official charging paper. Headline-only rows dropped. Named people and named operations kept."
 }
