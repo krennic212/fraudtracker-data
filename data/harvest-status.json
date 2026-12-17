@@ -1,13 +1,30 @@
 {
-  "checkedAt": 1797466212504,
+  "checkedAt": 1797466670467,
   "added": [
-    "Marco Ramirez",
-    "JOHN DOE",
-    "Nadine Jean Baptiste",
-    "Nathalie P. Fominaya"
+    "Dell John Navata",
+    "Boynton Eye Institute, P.A.",
+    "Alexandria Eye and Laser Center LLC",
+    "iCare Radiology LLC",
+    "Insight Radiology LLC",
+    "Marios Michalakis",
+    "Khayyam Arif Oglu Farajov",
+    "Ariyah Robyn Tyler",
+    "Tier S. Hill",
+    "Tywone L. Vaughan",
+    "Antwan Smith",
+    "Deontre M. Peoples",
+    "Kfir Baroan",
+    "James C. Bradford",
+    "Ashli Forbes",
+    "LEI YE",
+    "Marcello C. Banes",
+    "Stephanie R. Lindsey",
+    "Eric Brian Rosenberg",
+    "Olamide Shanu",
+    "Rachelle Pritchard"
   ],
   "enriched": [],
   "laterStages": [],
-  "scanned": 1141,
+  "scanned": 1152,
   "note": "Hourly: justice.gov + seed releases + Invasion Update official voting rows + USDA + HHS/SBA/SSA/IRS/DOL/VA OIG + Idaho AG Medicaid-fraud newsroom + state election-crime newsrooms (AGs, FDLE, SOS; voting releases only) + verified news that cites an official charging paper. Headline-only rows dropped. Named people and named operations kept."
 }
