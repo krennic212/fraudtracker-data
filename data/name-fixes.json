@@ -35,6 +35,16 @@
       "id": "harvest-https-www-vaoig-gov-investigative-updates-fded02df59",
       "name": "Darryl Lamont Young",
       "reason": "Boilerplate stuck to name ('Teaser Content Darryl Lamont Young'). VA OIG investigative-updates page names 'Darryl Lamont Young'."
+    },
+    {
+      "id": "harvest-https-www-justice-gov-usao-mdga-pr-former-edison-870fe5ae4c",
+      "name": "Tami Fincher",
+      "reason": "Job title taken as the name ('City Clerk'). M.D. Ga. Dec 15 release: 'Tami Fincher, 65, of Arlington, Georgia, was sentenced'."
+    },
+    {
+      "id": "harvest-https-www-justice-gov-usao-edmi-pr-federal-jury--6ed2cede2b",
+      "name": "Michael Davis",
+      "reason": "Defunct business name taken as the name ('Le Ivy LLC'). E.D. Mich. Dec 16 release: 'Two Novi residents -- Michael Davis, 47 and Rachelle Pritchard, 38'; co-defendant Pritchard added by seed."
     }
   ]
 }

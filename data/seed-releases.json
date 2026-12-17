@@ -4731,6 +4731,296 @@
           "lon": -73.8648
         }
       }
+    },
+    {
+      "date": "2026-12-16",
+      "link": "https://www.justice.gov/opa/pr/nevada-man-charged-56m-medicare-wound-care-fraud-scheme",
+      "title": "Nevada Man Charged in $56M Medicare Wound Care Fraud Scheme",
+      "stage": "Charged",
+      "teaser": "A federal grand jury in the Northern District of Illinois returned an indictment yesterday charging Dell John Navata, 54, of Las Vegas, Nevada, with a $56 million scheme to defraud Medicare by billing for expensive amniotic wound allografts that were either never applied to patients or were applied to patients by people posing as medical professionals. “As alleged, this defendant targeted vulnerable Medicare beneficiaries, including people with dementia, in a scheme that generated more than $56 million in fraudulent billings,” said Assistant Attorney General Colin M. McDonald of the Justice Department’s National Fraud Enforcement Division.",
+      "names": [
+        "Dell John Navata"
+      ],
+      "places": {
+        "Dell John Navata": {
+          "city": "Las Vegas, NV",
+          "lat": 36.1699,
+          "lon": -115.1398
+        }
+      },
+      "schemeKey": "ndil-navata-medicare-wound-allografts"
+    },
+    {
+      "date": "2026-12-15",
+      "link": "https://www.justice.gov/usao-mdfl/pr/four-additional-medical-practices-florida-and-louisiana-agree-pay-more-5m-resolve",
+      "title": "Four Additional Medical Practices in Florida and Louisiana Agree to Pay More Than $5M to Resolve Allegations of Fraudulent Claims for Cranial Ultrasounds",
+      "stage": "Civil settlement (allegations only, no determination of liability)",
+      "teaser": "Tampa, FL — Florida ophthalmology practice Boynton Eye Institute, P.A., Louisiana ophthalmology practice Alexandria Eye and Laser Center LLC doing business as Louisiana Eye & Laser Center, and two affiliated Florida radiology practices, iCare Radiology LLC and Insight Radiology LLC, have agreed to pay a total of more than $5 million to resolve alleged violations of the False Claims Act arising from their billing for trans-cranial doppler ultrasounds (TCDs) through a kickback arrangement with a third-party testing company. The settlements announced today resolve allegations that the settling practices knowingly submitted, and caused the submission of, false claims to Medicare and Medicaid for medically unnecessary TCDs.",
+      "names": [
+        "Boynton Eye Institute, P.A.",
+        "Alexandria Eye and Laser Center LLC",
+        "iCare Radiology LLC",
+        "Insight Radiology LLC"
+      ],
+      "places": {
+        "Boynton Eye Institute, P.A.": {
+          "city": "Boynton Beach, FL",
+          "lat": 26.5318,
+          "lon": -80.0905
+        },
+        "Alexandria Eye and Laser Center LLC": {
+          "city": "Alexandria, LA",
+          "lat": 31.3113,
+          "lon": -92.4451
+        },
+        "iCare Radiology LLC": {
+          "city": "Tampa, FL",
+          "lat": 27.9506,
+          "lon": -82.4572
+        },
+        "Insight Radiology LLC": {
+          "city": "Tampa, FL",
+          "lat": 27.9506,
+          "lon": -82.4572
+        }
+      },
+      "schemeKey": "mdfl-tcd-ultrasound-kickback-fca"
+    },
+    {
+      "date": "2026-12-16",
+      "link": "https://www.justice.gov/usao-ma/pr/owner-two-restaurants-sentenced-prison-employment-tax-scheme",
+      "title": "Owner of Two Restaurants Sentenced to Prison for Employment Tax Scheme",
+      "stage": "Sentenced",
+      "teaser": "BOSTON – The owner and operator of two Massachusetts restaurants was sentenced on Dec. 8, 2026 in federal court in Boston for paying employees in cash over the course of six years without withholding and paying federal employment taxes to the Internal Revenue Service (IRS). Marios Michalakis, 44, of Westwood, Mass., was sentenced by U.S. Senior District Judge Nathaniel M. Gorton sentenced to nine months in prison, to be followed by two years of supervised release with the first three months in home detention with electronic monitoring. Michalakis was also ordered to pay restitution of $515,815 to the IRS, $69,143 to the Massachusetts Department of Revenue, $1,920,209 to the Small Business Administration and a special assessment of $600. In September 2026 , Michalakis pleaded guilty to six counts of failing to collect, report and pay federal and state employment taxes.",
+      "names": [
+        "Marios Michalakis"
+      ],
+      "places": {
+        "Marios Michalakis": {
+          "city": "Westwood, MA",
+          "lat": 42.2134,
+          "lon": -71.2245
+        }
+      },
+      "schemeKey": "ma-michalakis-employment-tax"
+    },
+    {
+      "date": "2026-12-16",
+      "link": "https://www.justice.gov/usao-mdfl/pr/azerbaijani-national-sentenced-33-months-federal-prison-1-million-wire-fraud-and-money",
+      "title": "Azerbaijani National Sentenced to 33 Months in Federal Prison for $1 Million Wire Fraud and Money Laundering Scheme Against the United States Postal Service",
+      "stage": "Sentenced",
+      "teaser": "Orlando, Florida – Khayyam Arif Oglu Farajov (40), an Azerbaijani national, was sentenced today by U.S. District Judge Gregory A. Presnell to 33 months in federal prison in connection with a scheme to fraudulently obtain payments from the United States Postal Service (USPS). The court also ordered Farajov to pay $993,979 in restitution to the USPS and ordered Farajov to forfeit the contents of his two personal brokerage accounts, valued in excess of $2.3 million, which contain the laundered proceeds of the offense. Farajov pleaded guilty on October 8, 2026. United States Attorney Gregory W. Kehoe made the announcement. According to court documents and information provided at the sentencing hearing, Farajov owned and operated Talishco LLC, a trucking and freight brokerage company in Orlando. In May 2022, Farajov enrolled Talishco in the USPS “Freight Auction” program to transport bulk mail for the USPS.",
+      "names": [
+        "Khayyam Arif Oglu Farajov"
+      ],
+      "places": {
+        "Khayyam Arif Oglu Farajov": {
+          "city": "Orlando, FL",
+          "lat": 28.5384,
+          "lon": -81.3789
+        }
+      },
+      "schemeKey": "mdfl-farajov-usps-freight-auction",
+      "nationality": {
+        "Khayyam Arif Oglu Farajov": "an Azerbaijani national"
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "link": "https://www.justice.gov/usao-edva/pr/five-people-sentenced-conspiracy-file-unemployment-insurance-claims-names-inmates",
+      "title": "Five people sentenced for conspiracy to file unemployment insurance claims in the names of inmates",
+      "stage": "Sentenced",
+      "teaser": "NORFOLK, Va. – The final defendant was sentenced today for a conspiracy to file fraudulent COVID-era unemployment claims using the identities of people incarcerated in Virginia. This case is part of the Trump Administration’s Task Force to Eliminate Fraud. The Coronavirus Aid, Relief, and Economic Security (CARES) Act, signed into law March 27, 2020, expanded states’ ability to provide unemployment insurance (UI) for many workers impacted by the COVID-19 pandemic. According to court documents, on May 2, 2020, Ariyah Robyn Tyler, of Suffolk, filed a UI claim through the Virginia Employment Commission, which administering the UI compensation program in Virginia, and received approximately $21,368. Tyler then conspired with others, including Tier S. Hill, aka Tier Chapman or Tia, of Virginia Beach, and Tywone L. Vaughan, of Portsmouth, to use the personal identifying information (PII) of inmates housed by the Virginia Department of Corrections to file UI claims. Two additional conspirators, Antwan Smith and Deontre M. Peoples, both of Portsmouth, collected the PII of fellow inmates and passed it along to their co-conspirators for a substantial share of the proceeds. Many of the inmates whose PII was used to file UI claims received little if any of the proceeds from the scheme. Some conspirators also stole the PII of unconsenting non-inmates and used that information to file additional claims.",
+      "names": [
+        "Ariyah Robyn Tyler",
+        "Tier S. Hill",
+        "Tywone L. Vaughan",
+        "Antwan Smith",
+        "Deontre M. Peoples"
+      ],
+      "places": {
+        "Ariyah Robyn Tyler": {
+          "city": "Suffolk, VA",
+          "lat": 36.7282,
+          "lon": -76.5836
+        },
+        "Tier S. Hill": {
+          "city": "Virginia Beach, VA",
+          "lat": 36.8529,
+          "lon": -75.978
+        },
+        "Tywone L. Vaughan": {
+          "city": "Portsmouth, VA",
+          "lat": 36.8354,
+          "lon": -76.2983
+        },
+        "Antwan Smith": {
+          "city": "Portsmouth, VA",
+          "lat": 36.8354,
+          "lon": -76.2983
+        },
+        "Deontre M. Peoples": {
+          "city": "Portsmouth, VA",
+          "lat": 36.8354,
+          "lon": -76.2983
+        }
+      },
+      "schemeKey": "edva-inmate-ui-claims-conspiracy"
+    },
+    {
+      "date": "2026-12-16",
+      "link": "https://www.justice.gov/usao-nj/pr/bergen-county-business-owner-sentenced-imprisonment-evading-taxes",
+      "title": "Bergen County Business Owner Sentenced to Imprisonment for Evading Taxes",
+      "stage": "Sentenced",
+      "teaser": "NEWARK, N.J. – A Bergen County business owner was sentenced today for evading over $230,000 in income taxes and payroll taxes, U.S. Attorney Robert Frazer announced. Kfir Baroan, 51, of Wayne, New Jersey, pleaded guilty on April 21, 2026, to tax evasion and willful failure to pay over payroll taxes associated with his business. Baroan was sentenced today by U.S. District Judge Michael E. Farbiarz in Newark federal court today to 5 months’ imprisonment, three years’ supervised release including two years’ home detention, and ordered to pay $234,160 in restitution and a fine of $10,000.",
+      "names": [
+        "Kfir Baroan"
+      ],
+      "places": {
+        "Kfir Baroan": {
+          "city": "Wayne, NJ",
+          "lat": 40.9254,
+          "lon": -74.2765
+        }
+      },
+      "schemeKey": "nj-baroan-tax-evasion"
+    },
+    {
+      "date": "2026-12-16",
+      "link": "https://www.justice.gov/usao-ks/pr/army-sentenced-after-jury-convicts-him-defrauding-va-170000",
+      "title": "Army veteran sentenced after jury convicts him for defrauding VA of $170,000",
+      "stage": "Sentenced",
+      "teaser": "TOPEKA, KAN. – A U.S. Army veteran was sentenced to 12 months and one day in prison after a jury convicted him of defrauding the U.S. Department of Veterans Affairs (VA) of over $170,000 in caregiver benefit payments. According to court documents, James C. Bradford, 50, of Junction City, Kansas, was found guilty of one count of conspiracy to defraud the government and one count of theft of public money, property, or records. The VA operates the Program of Comprehensive Assistance for Family Caregivers (PCAFC). PCAFC provides monthly compensation to caregivers of veterans and service members who spend substantial amounts of time providing care that can limit their ability to work.",
+      "names": [
+        "James C. Bradford"
+      ],
+      "places": {
+        "James C. Bradford": {
+          "city": "Junction City, KS",
+          "lat": 39.0286,
+          "lon": -96.8314
+        }
+      },
+      "schemeKey": "ks-bradford-va-caregiver"
+    },
+    {
+      "date": "2026-12-16",
+      "link": "https://www.justice.gov/usao-wdmo/pr/kansas-city-woman-sentenced-covid-19-fraud",
+      "title": "Kansas City Woman Sentenced for COVID-19 Fraud",
+      "stage": "Sentenced",
+      "teaser": "KANSAS CITY, Mo. – A Kansas City, Mo., woman was sentenced in federal court today for her role resulting in more than $1.3 million in fraudulent Paycheck Protection Program (PPP) loans being issued under the Coronavirus Aid, Relief, and Economic Security (CARES) Act. Ashli Forbes, 41, was sentenced by U.S. District Judge Greg Kays to 24 months in prison based upon her guilty pleas to wire fraud and money laundering. Forbes filed two false PPP loan applications for her businesses, Forbes Realty Company and Left Lane Motors. Each of the PPP applications falsely stated the average monthly payroll of the business and contained false payroll and tax records.",
+      "names": [
+        "Ashli Forbes"
+      ],
+      "places": {
+        "Ashli Forbes": {
+          "city": "Kansas City, MO",
+          "lat": 39.0997,
+          "lon": -94.5786
+        }
+      },
+      "schemeKey": "wdmo-forbes-ppp"
+    },
+    {
+      "date": "2026-12-15",
+      "link": "https://www.justice.gov/usao-ct/pr/queens-resident-sentenced-3-years-federal-prison-vehicle-theft-scheme",
+      "title": "Queens Resident Sentenced to 3 Years in Federal Prison for Vehicle Theft Scheme",
+      "stage": "Sentenced",
+      "teaser": "David X. Sullivan, United States Attorney for the District of Connecticut, announced that LEI YE, also known as “Larry,” 43, of, was sentenced today by U.S. District Judge Sarala V. Nagala in Hartford to 36 months of imprisonment for offenses related to a series of vehicle thefts from a Greenwich car dealership utilizing personal information from identity theft victims. According to court documents and statements made in court, Ye and others used stolen personal and financial information and stolen or counterfeit identity cards from multiple identity theft victims to apply for loans to purchase or lease at least six luxury vehicles with a total value of more than $684,000 from a car dealership in Greenwich. They then transported the vehicles to New York and sought to resell them. Le, a citizen of China and lawful permanent resident of the U.S., has a criminal history that includes several convictions in New York and New Jersey fraud-related offenses.",
+      "names": [
+        "LEI YE"
+      ],
+      "places": {
+        "LEI YE": {
+          "city": "Queens, NY",
+          "lat": 40.7282,
+          "lon": -73.7949
+        }
+      },
+      "schemeKey": "ct-lei-ye-vehicle-theft-bank-fraud",
+      "nationality": {
+        "LEI YE": "a citizen of China and lawful permanent resident of the U.S."
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "link": "https://www.justice.gov/usao-ndga/pr/newton-county-commissioners-convicted-defrauding-taxpayers-filing-false-tax-returns",
+      "title": "Newton County Commissioners Convicted of Defrauding Taxpayers by Filing False Tax Returns and Bogus COVID Relief Applications",
+      "stage": "Convicted",
+      "teaser": "ATLANTA – Following a six-day trial, a federal jury convicted Marcello C. Banes and Stephanie R. Lindsey, the suspended Chairman and District 3 Commissioner of the Newton County Board of Commissioners, of tax fraud, conspiracy to commit wire fraud, and wire fraud. The jury also convicted Banes of theft of government funds. “Banes and Lindsey cheated taxpayers by filing fraudulent tax returns and pandemic relief applications,” said U.S. Attorney Theodore S. Hertzberg. “My office and our law enforcement partners will vigorously investigate, prosecute, and bring to justice elected officials who abuse their offices to serve themselves instead of hardworking Americans.”",
+      "names": [
+        "Marcello C. Banes",
+        "Stephanie R. Lindsey"
+      ],
+      "places": {
+        "Marcello C. Banes": {
+          "city": "Newton County, GA",
+          "lat": 33.5968,
+          "lon": -83.8602
+        },
+        "Stephanie R. Lindsey": {
+          "city": "Newton County, GA",
+          "lat": 33.5968,
+          "lon": -83.8602
+        }
+      },
+      "schemeKey": "ndga-newton-county-commissioners-tax-covid"
+    },
+    {
+      "date": "2026-12-16",
+      "link": "https://www.justice.gov/opa/pr/mississippi-man-sentenced-prison-tax-evasion",
+      "title": "Mississippi Man Sentenced to Prison for Tax Evasion",
+      "stage": "Sentenced",
+      "teaser": "A Mississippi man was sentenced today to 24 months in prison for evading the payment of more than $2 million in federal income taxes. According to court documents and statements made in court, Eric Brian Rosenberg of Ocean Springs, Mississippi, learned in 2016 that an IRS revenue officer was trying to collect income taxes he owed, then spent the next five years trying to evade payment of those taxes. Between 2016 and 2020, in a practice known as “check churning,” Rosenberg repeatedly removed most of the money out of his checking account by purchasing a cashier’s check and holding that check until he wanted cash.",
+      "names": [
+        "Eric Brian Rosenberg"
+      ],
+      "places": {
+        "Eric Brian Rosenberg": {
+          "city": "Ocean Springs, MS",
+          "lat": 30.4113,
+          "lon": -88.8278
+        }
+      },
+      "schemeKey": "opa-rosenberg-tax-evasion"
+    },
+    {
+      "date": "2026-12-15",
+      "link": "https://www.justice.gov/opa/pr/extradited-nigerian-national-sentenced-money-laundering-connection-sextortion-and-other",
+      "title": "Extradited Nigerian National Sentenced for Money Laundering in Connection with Sextortion and Other Fraud Schemes",
+      "stage": "Sentenced",
+      "teaser": "Olamide Shanu, 35, a Nigerian national, was sentenced today to eight years in prison for his role in several cyber-enabled sextortion schemes that defrauded approximately 150 American victims and caused millions of dollars in losses. Shanu received approximately $2,500,000 in profits. Last month, the Justice Department announced that prosecutors have taken action to protect Americans in over 400 cases against over 800 defendants as part of the Cyber-Enabled Scam Initiative (CSI).",
+      "names": [
+        "Olamide Shanu"
+      ],
+      "places": {
+        "Olamide Shanu": {
+          "city": "Boise, ID",
+          "lat": 43.615,
+          "lon": -116.2023
+        }
+      },
+      "schemeKey": "id-shanu-sextortion-fraud-laundering",
+      "nationality": {
+        "Olamide Shanu": "a Nigerian national"
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "link": "https://www.justice.gov/usao-edmi/pr/federal-jury-convicts-pair-behind-multimillion-dollar-covid-fraud-scheme",
+      "title": "Federal Jury Convicts Pair Behind Multimillion Dollar COVID Fraud Scheme",
+      "stage": "Convicted",
+      "teaser": "DETROIT – Two Novi residents -- Michael Davis, 47 and Rachelle Pritchard, 38 -- who conducted a pandemic-era government benefit scheme that involved the stolen identities of over 100 individuals and raked in approximately $2 million, were convicted of conspiracy to commit wire fraud announced United States Attorney Jerome F. Gorgon Jr. The jury also convicted Davis of aggravated identity theft and wire fraud. Gorgon was joined in the announcement by Anthony P. D’Esposito, Inspector General, U.S. Department of Labor, Todd Strom, Acting Special Agent in Charge, Detroit Field Office, IRS-CI and Jason Palmer, director of the Michigan Unemployment Insurance Agency. Between March 2020 and July 2021, Davis and Pritchard used the stolen identities to collect $1.9 million worth of fraudulent unemployment ATM cards and checks and use them or deposit them into their own bank accounts.",
+      "names": [
+        "Rachelle Pritchard"
+      ],
+      "places": {
+        "Rachelle Pritchard": {
+          "city": "Novi, MI",
+          "lat": 42.4806,
+          "lon": -83.4755
+        }
+      }
     }
   ]
 }
