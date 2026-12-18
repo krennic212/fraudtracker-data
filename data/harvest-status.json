@@ -1,22 +1,14 @@
 {
-  "checkedAt": 1797559735320,
+  "checkedAt": 1797619671277,
   "added": [
-    "Ignasio Luna-Nava",
-    "Laminda Thompson",
-    "Artem Vladimirovich Revenskii",
-    "Rochester Farms LLC",
-    "Joviniano Cruz-Perez",
-    "Gervin Aldana-Oroman",
-    "RACHEL CRAWFORD",
-    "Tomas Garcia",
-    "Derek Childers",
-    "CEDRICK TAYLOR",
-    "Tapan Trivedi",
-    "Vonessa McGrowder",
-    "Elvis Sonson"
+    "Jared Morey",
+    "Elisha Morey",
+    "Amadou Kane Diallo",
+    "Hussein Fadl Osman",
+    "Benjamin Keith Albert"
   ],
   "enriched": [],
   "laterStages": [],
-  "scanned": 1143,
+  "scanned": 1139,
   "note": "Hourly: justice.gov + seed releases + Invasion Update official voting rows + USDA + HHS/SBA/SSA/IRS/DOL/VA OIG + Idaho AG Medicaid-fraud newsroom + state election-crime newsrooms (AGs, FDLE, SOS; voting releases only) + verified news that cites an official charging paper. Headline-only rows dropped. Named people and named operations kept."
 }
