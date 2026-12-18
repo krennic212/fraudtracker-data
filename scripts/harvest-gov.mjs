@@ -1128,7 +1128,10 @@ export function ingest(existing, have, added, item, office) {
   if (isExcluded({ link: item.link })) return;
   if (Number.isFinite(item.when) && item.when < CUTOFF) return;
   // A voting seed (official release, Krennic-approved cross-post) is in scope like any election case.
-  const program = item.voting === true || keepBlob(item.title, item.teaser || "");
+  // A seed may carry "keepApproved": a Krennic decision to list that one release even though the keep rules
+  // do not cover it (first: D.N.J. Dec 11, 2026 customs-duty fraud, Yuri Alishaev / Natanielle S. Elishaev /
+  // Eliyahu Elishaev, approved Dec 17, 2026). Only harvestSeed passes it; the keep rules themselves are unchanged.
+  const program = item.voting === true || item.keepApproved === true || keepBlob(item.title, item.teaser || "");
   // Not a government program: a private-victim fraud release, kept only for defendants the release states are
   // non-citizens (Krennic 2026-10-20). fullText is the whole release body when the source gave one.
   const fullText = `${item.title}. ${item.fullText || item.teaser || ""}`;
@@ -1313,6 +1316,8 @@ export function harvestSeed(existing, have, added, seedFile = SEED) {
       // A seed for an official voting / registration-fraud case (e.g. cross-posted from Invasion Update) is
       // filed as voting even when its excerpt's charge wording is a naturalization or citizenship count.
       ...(r.voting === true ? { voting: true } : {}),
+      // Case-scoped Krennic approval to keep this one seeded release (see ingest).
+      ...(r.keepApproved ? { keepApproved: true } : {}),
       ...(r.nationality && typeof r.nationality === "object" ? { nationality: r.nationality } : {}),
       ...(r.places && typeof r.places === "object" ? { places: r.places } : {}),
       ...(r.nameIn && typeof r.nameIn === "object" ? { nameIn: r.nameIn } : {}),

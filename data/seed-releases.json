@@ -5021,6 +5021,36 @@
           "lon": -83.4755
         }
       }
+    },
+    {
+      "date": "2026-12-11",
+      "link": "https://www.justice.gov/usao-nj/pr/three-new-york-city-diamond-district-jewelers-charged-large-scale-trade-fraud-smuggling",
+      "title": "Three New York City Diamond District Jewelers Charged in Large-Scale Trade Fraud, Smuggling, and Money Laundering Schemes",
+      "stage": "Charged",
+      "teaser": "NEWARK, NJ. – Three individuals who controlled a New York City Diamond District jewelry company were charged yesterday with engaging in various schemes to illegally evade more than $6,580,383.76 in customs duties on more than $119,643,341.16 in jewelry imports into the United States, U.S. Attorney Robert Frazer announced. Yuri Alishaev, a/k/a “Yuri Elishaev” (“Yuri”), 55, of Queens, New York; Natanielle S. Elishaev, a/k/a “Nathaniell Elishaev,” a/k/a “Nati Elishaev” (“Natanielle”), 30, of Queens, New York; and Eliyahu Elishaev, a/k/a “Eliyahu Alishaev,” a/k/a “Eli Elishaev,” a/k/a “Eli Alishaev” (“Eliyahu”), 22, of Queens, New York, were charged by a three-count criminal complaint with (1) conspiracy to commit wire fraud; (2) conspiracy to enter goods by false statements and to smuggle goods into the United States; and (3) international promotional money laundering conspiracy. Yuri, Natanielle, and Eliyahu had their initial appearances today before U.S. Magistrate Judge Jessica S. Allen in Newark federal court. Yuri was detained, and Natanielle and Eliyahu were released on bail. According to documents filed in this case and statements made in court: The defendants owned, controlled, or directed a New York City jewelry company commonly referred to “Alishaev Brothers,” which has operated through various corporate entities, including, Alishaev Brothers AY Inc., Alishaev Brothers, Inc., and Alishaev Brothers Aye Corp. Since at least in or around 2021, the defendants engaged in a conspiracy to evade lawful duties on imports of goods (including gold jewelry) into the United States, thereby evading millions of dollars of U.S. duties imposed on those goods. From in or around 2021 until in or around mid-2025, the defendants conspired with PT Untung Bersama Sejahtera, a/k/a “UBS Gold” (“UBS Gold”) and a Jordanian jewelry company to transship jewelry manufactured in Indonesia (whose imports were subject to U.S. duties) through Jordan (which had duty-free treatment with the United States) by falsely claiming that the gold jewelry was made or manufactured in the country of Jordan, and thus paid less per gram than the amount required under the regular duty rate for imports shipped directly from Indonesia into the United States. UBS Gold and multiple employees and agents were separately charged in November 2025 for their involvement in this scheme. In or around early 2025, the United States began imposing tariffs on shipments from certain countries, including Indonesia and Jordan. In response to these new tariffs in or around 2025, the defendants and UBS Gold altered their scheme to evade the new tariffs, in addition to the previously evaded duties for Indonesian goods, by transshipping through Hong Kong (while simultaneously evading the full duties on imports from Hong Kong). The defendants’ trade fraud scheme continued and evolved through 2026. For example, in or around October 2026, U.S. Customs and Border Protection detained a shipment from a Hong Kong company to Alishaev Brothers that showed Alishaev Brothers falsely represented the type and weight of more than 15,000 pieces of gold jewelry, undervaluing the shipment by millions of dollars, and thereby attempting to evade substantial duties that would have applied to the shipment. And in or around November 2026, the defendants conspired to import—and did personally import from Hong Kong in their carry-on luggage—more than 80 kilograms of gold jewelry that was falsely declared as silver or silver-bonded gold jewelry instead of gold jewelry, thereby undervaluing the jewelry and evading the lawful duties that would otherwise apply. Through these schemes, from in or around 2021 through in or around November 2026, the defendants evaded at least approximately $6,580,383.76 in duties on more than approximately $119,643,341.16 in jewelry imported into the United States.",
+      "names": [
+        "Yuri Alishaev",
+        "Natanielle S. Elishaev",
+        "Eliyahu Elishaev"
+      ],
+      "places": {
+        "Yuri Alishaev": {
+          "city": "Queens, NY",
+          "lat": 40.7282,
+          "lon": -73.7949
+        },
+        "Natanielle S. Elishaev": {
+          "city": "Queens, NY",
+          "lat": 40.7282,
+          "lon": -73.7949
+        },
+        "Eliyahu Elishaev": {
+          "city": "Queens, NY",
+          "lat": 40.7282,
+          "lon": -73.7949
+        }
+      },
+      "keepApproved": "Krennic 2026-12-17: add the D.N.J. customs-duty fraud case (Yuri Alishaev, Natanielle S. Elishaev, Eliyahu Elishaev). Case-scoped keep for this one release only; the keep rules are unchanged."
     }
   ]
 }

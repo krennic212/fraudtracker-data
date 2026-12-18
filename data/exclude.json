@@ -296,6 +296,13 @@
       "match": "person",
       "reason": "Name glitch / duplicate cleanup (Krennic standing OK 2026-11-24): VA OIG investigative-updates page prefix 'Teaser Content' parsed into the name; same person and case as the kept DOJ row Trinity Schmitz (usao-or Dec 10, Navy veteran, VA disability benefits fraud). Person-scoped so other VA OIG rows stay.",
       "decided": "Tech 2026-12-15 under Krennic standing OK 2026-11-24"
+    },
+    {
+      "sourceUrl": "https://www.justice.gov/usao-ndil/pr/man-who-illegally-possessed-loaded-handgun-downtown-chicago-train-station-sentenced",
+      "id": "harvest-https-www-justice-gov-usao-ndil-pr-man-who-illeg-94b12be8c6",
+      "name": "ALPHONZO S. JONES",
+      "reason": "Felon in possession of a loaded handgun (N.D. Ill. Dec 16), no fraud or government program; out of scope (added by the Dec 16 harvest)",
+      "decided": "Krennic 2026-12-17"
     }
   ]
 }
