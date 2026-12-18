@@ -1,11 +1,22 @@
 {
-  "checkedAt": 1797536513164,
+  "checkedAt": 1797559735320,
   "added": [
-    "Wayne Henry",
-    "Andrew Mahn"
+    "Ignasio Luna-Nava",
+    "Laminda Thompson",
+    "Artem Vladimirovich Revenskii",
+    "Rochester Farms LLC",
+    "Joviniano Cruz-Perez",
+    "Gervin Aldana-Oroman",
+    "RACHEL CRAWFORD",
+    "Tomas Garcia",
+    "Derek Childers",
+    "CEDRICK TAYLOR",
+    "Tapan Trivedi",
+    "Vonessa McGrowder",
+    "Elvis Sonson"
   ],
   "enriched": [],
   "laterStages": [],
-  "scanned": 1150,
+  "scanned": 1143,
   "note": "Hourly: justice.gov + seed releases + Invasion Update official voting rows + USDA + HHS/SBA/SSA/IRS/DOL/VA OIG + Idaho AG Medicaid-fraud newsroom + state election-crime newsrooms (AGs, FDLE, SOS; voting releases only) + verified news that cites an official charging paper. Headline-only rows dropped. Named people and named operations kept."
 }
