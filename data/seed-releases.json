@@ -5051,6 +5051,51 @@
         }
       },
       "keepApproved": "Krennic 2026-12-17: add the D.N.J. customs-duty fraud case (Yuri Alishaev, Natanielle S. Elishaev, Eliyahu Elishaev). Case-scoped keep for this one release only; the keep rules are unchanged."
+    },
+    {
+      "date": "2026-12-17",
+      "link": "https://www.justice.gov/usao-ndga/pr/convicted-felons-sentenced-federal-prison-4-million-covid-fraud-scheme",
+      "title": "Convicted Felons Sentenced to Federal Prison for $4 Million COVID Fraud Scheme",
+      "stage": "Sentenced",
+      "teaser": "ATLANTA – Clyde Chavo, a multi-convicted felon, has been sentenced to federal prison for stealing more than $4 million in fraudulent Paycheck Protection Program (“PPP”) loans. Theodore Jackson, a career criminal who participated in Chavo’s scheme, was previously sentenced for obtaining approximately $870,000 of those bogus PPP loans.",
+      "names": [
+        "Clyde Chavo",
+        "Theodore Jackson"
+      ],
+      "places": {
+        "Clyde Chavo": {
+          "city": "Atlanta, GA",
+          "lat": 33.749,
+          "lon": -84.388
+        },
+        "Theodore Jackson": {
+          "city": "Atlanta, GA",
+          "lat": 33.749,
+          "lon": -84.388
+        }
+      },
+      "schemeKey": "ndga-chavo-jackson-ppp-fraud"
+    },
+    {
+      "date": "2026-12-17",
+      "link": "https://www.justice.gov/usao-sdca/pr/mexican-national-admits-17-year-identity-theft-us-army-veteran-0",
+      "title": "Mexican National Admits to 17-year Identity Theft on U.S. Army Veteran",
+      "stage": "Pleaded guilty",
+      "teaser": "SAN DIEGO – Edickson Salazar Cortes, a citizen of Mexico, pleaded guilty in federal court today to fraud, obstruction and immigration-related charges, admitting that he stole the identity of a U.S. citizen and committed a series of crimes in the victim’s name while the victim served as a soldier in the U.S. Army. According to his plea agreement, Salazar unlawfully entered the United States in 2005. Four years later, he obtained a birth certificate and social security card in David Emmanuel Collazo’s name. In 2013, Salazar obtained a U.S. Passport under Collazo’s identity and returned to the United States.",
+      "names": [
+        "Edickson Salazar Cortes"
+      ],
+      "places": {
+        "Edickson Salazar Cortes": {
+          "city": "San Diego, CA",
+          "lat": 32.7157,
+          "lon": -117.1611
+        }
+      },
+      "schemeKey": "sdca-salazar-cortes-identity-theft-fraud",
+      "nationality": {
+        "Edickson Salazar Cortes": "a citizen of Mexico"
+      }
     }
   ]
 }

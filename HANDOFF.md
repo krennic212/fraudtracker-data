@@ -744,3 +744,8 @@ Harvester fixes (scripts/harvest-gov.mjs, scripts/harvest-parse.mjs; tests: scri
 - Dry run: officialUrl old vs new on 908 feed rows, 196 seeds, 2,079 Invasion rows and 360 recent DOJ API releases: 0 flips.
   Full offline pipeline: only the 5 old rows removed and 6 rows added (5 corrected + Hayward Tyler); 0 other rows changed.
   909 rows. Tests 246/246 (scripts/harvest-audit-1126.test.mjs).
+
+## 2026-12-18 daily missed-cases check
+- Seeded 3 missed rows in data/seed-releases.json: Clyde Chavo + Theodore Jackson (usao-ndga Dec 17, $4M PPP COVID fraud, Sentenced, one schemeId) and Edickson Salazar Cortes (usao-sdca Dec 17, Mexican citizen, Pleaded guilty to 17-year identity theft fraud on U.S. Army veteran).
+- Duplicate cleanup in data/exclude.json (person-scoped, standing OK 2026-11-24): excluded 'Harinder Singh Sanghera' (usao-ks Dec 17), which is an a.k.a. of kept row 'Harinder Singh' on the same release. Dry run: 3 added, 1 removed, 0 other flips. Tests 264/264.
+- Flagged for Krennic decision (not excluded): Ignasio Luna-Nava (usao-cdca Dec 17, assault on ICE officer + theft of body-worn camera, no fraud).

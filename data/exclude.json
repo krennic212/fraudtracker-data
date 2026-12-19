@@ -303,6 +303,14 @@
       "name": "ALPHONZO S. JONES",
       "reason": "Felon in possession of a loaded handgun (N.D. Ill. Dec 16), no fraud or government program; out of scope (added by the Dec 16 harvest)",
       "decided": "Krennic 2026-12-17"
+    },
+    {
+      "sourceUrl": "https://www.justice.gov/usao-ks/pr/immigrant-stripped-us-citizenship-using-fake-identity-naturalize",
+      "id": "harvest-https-www-justice-gov-usao-ks-pr-immigrant-strip-79f4d46ffc",
+      "name": "Harinder Singh Sanghera",
+      "match": "person",
+      "reason": "Duplicate cleanup (Krennic standing OK 2026-11-24): USAO-KS Dec 17 release names one person ('Harinder Singh, a.k.a. Harinder Singh Sanghera a.k.a. Rushpal Singh'); parser created a second row for the a.k.a. Person-scoped so the primary row Harinder Singh stays.",
+      "decided": "Tech 2026-12-18 under Krennic standing OK 2026-11-24"
     }
   ]
 }
