@@ -311,6 +311,13 @@
       "match": "person",
       "reason": "Duplicate cleanup (Krennic standing OK 2026-11-24): USAO-KS Dec 17 release names one person ('Harinder Singh, a.k.a. Harinder Singh Sanghera a.k.a. Rushpal Singh'); parser created a second row for the a.k.a. Person-scoped so the primary row Harinder Singh stays.",
       "decided": "Tech 2026-12-18 under Krennic standing OK 2026-11-24"
+    },
+    {
+      "sourceUrl": "https://www.justice.gov/usao-cdca/pr/south-la-man-arrested-federal-indictment-charging-assault-ice-officer-and-theft",
+      "id": "harvest-https-www-justice-gov-usao-cdca-pr-south-la-man--0a4edac84d",
+      "name": "Ignasio Luna-Nava",
+      "reason": "Charged with assaulting an ICE officer and stealing a government-issued body-worn camera (C.D. Cal. Dec 17), no fraud or government program; out of scope (added by the Dec 18 harvest)",
+      "decided": "Krennic 2026-12-19"
     }
   ]
 }

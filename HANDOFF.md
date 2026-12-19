@@ -1,3 +1,8 @@
+## 2026-12-19 decision: exclude Ignasio Luna-Nava (Krennic, Dec 19)
+- Excluded Ignasio Luna-Nava (C.D. Cal. Dec 17, charged with assaulting an ICE officer and stealing a government-issued body-worn camera, no fraud). Whole-release entry (sourceUrl + id) in data/exclude.json, same pattern as ALPHONZO S. JONES and Azera Temia White; row removed from data/harvest.json, meta re-stamped.
+- Standing rule (Krennic, Dec 19): a case not related to defrauding the government does not belong on Fraud Ledger; exclude and block such rows quietly without asking him.
+- Dry run (full local harvest on the pre-change tree vs this tree): 1159 -> 1158; only Ignasio Luna-Nava removed; no row added; no existing row changed. Tests 264/264. ledger-dedupe no change; ledger-id OK.
+
 ## 2026-12-17 decisions: exclude ALPHONZO S. JONES, add the Elishaev customs-duty case (Krennic, Dec 17)
 - Excluded ALPHONZO S. JONES (N.D. Ill. Dec 16, felon with a loaded handgun, no fraud), added by the Dec 16 harvest. Whole-release entry (sourceUrl + id) in data/exclude.json, same pattern as Azera Temia White; row removed from data/harvest.json.
 - Added Yuri Alishaev, Natanielle S. Elishaev, Eliyahu Elishaev (D.N.J. Dec 11, Charged, criminal complaint, wire-fraud conspiracy to evade about $6.58M in U.S. customs duties; all three of Queens, NY; release states no citizenship). Seed in data/seed-releases.json with the release's own wording and stage "Charged". The keep rules do not cover customs-duty evasion, so the seed carries a new case-scoped "keepApproved" field that only harvestSeed passes to ingest (treated like a voting seed's in-scope flag). The keep rules are unchanged; no other seed uses the field.
