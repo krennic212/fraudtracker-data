@@ -1,12 +1,14 @@
 {
-  "checkedAt": 1797640187310,
+  "checkedAt": 1797892348060,
   "added": [
-    "Clyde Chavo",
-    "Theodore Jackson",
-    "Edickson Salazar Cortes"
+    "American Maplan Corporation",
+    "Emmanuel Akachukwu",
+    "Postal Service",
+    "John T. Crutchlow",
+    "Philip Hall"
   ],
   "enriched": [],
   "laterStages": [],
-  "scanned": 1141,
+  "scanned": 1147,
   "note": "Hourly: justice.gov + seed releases + Invasion Update official voting rows + USDA + HHS/SBA/SSA/IRS/DOL/VA OIG + Idaho AG Medicaid-fraud newsroom + state election-crime newsrooms (AGs, FDLE, SOS; voting releases only) + verified news that cites an official charging paper. Headline-only rows dropped. Named people and named operations kept."
 }
