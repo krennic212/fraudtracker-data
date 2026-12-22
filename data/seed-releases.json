@@ -5096,6 +5096,21 @@
       "nationality": {
         "Edickson Salazar Cortes": "a citizen of Mexico"
       }
+    },
+    {
+      "date": "2026-12-19",
+      "link": "https://www.justice.gov/opa/pr/nigerian-national-charged-three-counts-naturalization-fraud",
+      "title": "Nigerian National Charged with Three Counts of Naturalization Fraud",
+      "stage": "Charged",
+      "seat": "usao-ndga",
+      "teaser": "A federal grand jury in the Northern District of Georgia returned a three-count criminal indictment charging Oluwole Dominic Olomo, a Nigerian National, with one count of unlawful procurement of naturalization and two counts of unlawful procurement of naturalization by an ineligible person, announced the Justice Department. According to the indictment, Olomo obtained U.S. citizenship under the Biden administration in February 2023 after allegedly making a series of false statements and omissions on his naturalization application.",
+      "names": [
+        "Oluwole Dominic Olomo"
+      ],
+      "schemeKey": "ndga-olomo-naturalization-fraud",
+      "nationality": {
+        "Oluwole Dominic Olomo": "a Nigerian National"
+      }
     }
   ]
 }
