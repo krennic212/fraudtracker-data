@@ -5111,6 +5111,19 @@
       "nationality": {
         "Oluwole Dominic Olomo": "a Nigerian National"
       }
+    },
+    {
+      "date": "2026-12-21",
+      "link": "https://www.justice.gov/usao-ma/pr/westwood-man-charged-bribing-former-manager-responsible-safety-boston-public-school",
+      "title": "Westwood Man Charged With Bribing Former Manager Responsible for Safety of Boston Public School Buses",
+      "stage": "Charged",
+      "seat": "usao-ma",
+      "teaser": "BOSTON – The owner of a car and truck dealership in Foxboro, Mass., has been arrested and charged for allegedly bribing the Director of Fleet and Facilities for a company that managed the operations and maintenance of Boston Public Schools’ (BPS) fleet of school buses. Brett Rodman, 63, of Westwood, Mass., was charged in a superseding indictment with one count of paying bribes to Muller as an agent of BPS, one count of conspiring to commit bribery and one count of conspiring to commit honest services mail fraud. According to the superseding indictment, between April 2019 and May 2022, Rodman provided a stream of benefits to Muller in exchange for Muller steering more Transportation Company business to Rodman’s company. The alleged bribes included a Subaru engine, a used Ford F-150 pickup truck and a used Ford F-550 dump truck, with a total value of $37,580.",
+      "names": [
+        "Brett Rodman"
+      ],
+      "schemeKey": "ma-rodman-bps-bus-bribery",
+      "usdAlleged": 37580
     }
   ]
 }
