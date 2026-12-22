@@ -1,14 +1,16 @@
 {
-  "checkedAt": 1797892348060,
+  "checkedAt": 1797911485001,
   "added": [
-    "American Maplan Corporation",
-    "Emmanuel Akachukwu",
-    "Postal Service",
-    "John T. Crutchlow",
-    "Philip Hall"
+    "Oluwole Dominic Olomo",
+    "Edwin Lionel Santizo-Ralon",
+    "Marta Hernandez De Estrada",
+    "Namrata Patnaik",
+    "Lorianne Rawson",
+    "Jesse Jared Strongbo Sanchez",
+    "Brian Madl"
   ],
   "enriched": [],
   "laterStages": [],
-  "scanned": 1147,
+  "scanned": 1154,
   "note": "Hourly: justice.gov + seed releases + Invasion Update official voting rows + USDA + HHS/SBA/SSA/IRS/DOL/VA OIG + Idaho AG Medicaid-fraud newsroom + state election-crime newsrooms (AGs, FDLE, SOS; voting releases only) + verified news that cites an official charging paper. Headline-only rows dropped. Named people and named operations kept."
 }
