@@ -5096,6 +5096,26 @@
       "nationality": {
         "Edickson Salazar Cortes": "a citizen of Mexico"
       }
+    },
+    {
+      "date": "2026-12-21",
+      "link": "https://www.justice.gov/opa/pr/global-wound-care-medical-group-enters-525m-settlement-resolve-false-claims-act-allegations",
+      "title": "Global Wound Care Medical Group Enters $525M Settlement to Resolve False Claims Act Allegations",
+      "stage": "Civil settlement",
+      "seat": "usao-cdca",
+      "teaser": "Global Wound Care Medical Group, P.C. (GWC), a mobile wound care practice headquartered in Los Angeles, California, has agreed to a $525 million settlement to resolve allegations that it violated the False Claims Act by submitting false and fraudulent Medicare enrollment forms; paying kickbacks to independent-provider clinicians to induce them to apply more wound grafts; and falsely claiming that services were furnished “incident to” a physician’s care.",
+      "names": [
+        "Global Wound Care Medical Group, P.C."
+      ],
+      "places": {
+        "Global Wound Care Medical Group, P.C.": {
+          "city": "Los Angeles, CA",
+          "lat": 34.0522,
+          "lon": -118.2437
+        }
+      },
+      "schemeKey": "cdca-global-wound-care-medicare-false-claims",
+      "usdAlleged": 525000000
     }
   ]
 }
