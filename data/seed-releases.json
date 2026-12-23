@@ -5144,6 +5144,85 @@
       },
       "schemeKey": "cdca-global-wound-care-medicare-false-claims",
       "usdAlleged": 525000000
+    },
+    {
+      "date": "2026-12-22",
+      "link": "https://www.justice.gov/usao-edpa/pr/devereux-foundation-pay-775-million-resolve-allegations-related-psychiatric",
+      "title": "Devereux Foundation to Pay $7.75 Million to Resolve Allegations Related to Psychiatric Residential Treatment Facilities",
+      "stage": "Civil settlement (allegations only, no determination of liability)",
+      "teaser": "PHILADELPHIA – United States Attorney David Metcalf announced today that Pennsylvania nonprofit behavioral health organization The Devereux Foundation (“Devereux”) d/b/a Devereux Advanced Behavioral Health has agreed to pay $7,750,000 to resolve allegations that the company violated the False Claims Act by billing Medicaid for the treatment and housing of juveniles in psychiatric residential treatment facilities while failing to provide the level of care that federal and state regulations require.",
+      "names": [
+        "The Devereux Foundation"
+      ],
+      "places": {
+        "The Devereux Foundation": {
+          "city": "Philadelphia, PA",
+          "lat": 39.9526,
+          "lon": -75.1652
+        }
+      },
+      "schemeKey": "edpa-devereux-medicaid-false-claims",
+      "usdAlleged": 7750000
+    },
+    {
+      "date": "2026-12-22",
+      "link": "https://www.justice.gov/usao-edla/pr/napoleonville-man-charged-theft-government-funds",
+      "title": "Napoleonville Man Charged with Theft of Government Funds",
+      "stage": "Charged",
+      "teaser": "NEW ORLEANS – On December 17, 2026, BENJI MICHAEL BREAUX, (“BREAUX”), age 38, of Napoleonville, was charged by bill of information for theft of government funds, in violation of Title 18, United States Code, Section 641, announced United States Attorney David I. Courcelle. According to court documents, in or around December 2021, through December 2025, BREAUX, claimed a medical impairment and received approximately $120,242.90 in Social Security Disability Insurance Benefits for which he was not entitled.",
+      "names": [
+        "BENJI MICHAEL BREAUX"
+      ],
+      "places": {
+        "BENJI MICHAEL BREAUX": {
+          "city": "Napoleonville, LA",
+          "lat": 29.9435,
+          "lon": -91.1659
+        }
+      },
+      "schemeKey": "edla-breaux-ssdi-theft",
+      "usdAlleged": 120243
+    },
+    {
+      "date": "2026-12-22",
+      "link": "https://www.justice.gov/usao-ma/pr/operators-transnational-elder-fraud-scheme-sentenced",
+      "title": "Operators of Transnational Elder Fraud Scheme Sentenced",
+      "stage": "Sentenced",
+      "teaser": "BOSTON – Four Dominican nationals have been sentenced in federal court in Boston for their roles in running a transnational “call center” operation in the Dominican Republic that tricked hundreds of elderly victims in the United States into believing that their grandchildren or other close family members were in trouble and needed money. Oscar Manuel Castanos Garcia, 34, was sentenced yesterday, Dec. 21, 2026, to nine years in prison. On Nov. 2, 2026, Gerardo Heriberto Nuñez Nuñez, 42, was sentenced to 32 months in prison. Edward Jose Puello Garcia, 46, was sentenced on Oct. 2, 2026 to four years in prison. On Sept. 29, 2026, Joel Francisco Mathilda Leon, 27, was sentenced to three years in prison. A fifth defendant, Luis German Santos Burgos, 33, was sentenced on June 25, 2026 to 48 months in prison for his role in the elder fraud operation.",
+      "names": [
+        "Oscar Manuel Castanos Garcia",
+        "Gerardo Heriberto Nuñez Nuñez",
+        "Edward Jose Puello Garcia",
+        "Joel Francisco Mathilda Leon",
+        "Luis German Santos Burgos"
+      ],
+      "nationality": {
+        "Oscar Manuel Castanos Garcia": "a Dominican national",
+        "Gerardo Heriberto Nuñez Nuñez": "a Dominican national",
+        "Edward Jose Puello Garcia": "a Dominican national",
+        "Joel Francisco Mathilda Leon": "a Dominican national",
+        "Luis German Santos Burgos": "a Dominican national"
+      },
+      "schemeKey": "ma-dominican-elder-fraud-call-center"
+    },
+    {
+      "date": "2026-12-22",
+      "link": "https://www.justice.gov/usao-dc/pr/scam-center-strike-force-announces-extradition-chinese-scam-boss-who-ran-notorious-scam",
+      "title": "Scam Center Strike Force Announces Extradition of Chinese Scam Boss Who Ran Notorious Scam Centers in Burma Targeting Americans",
+      "stage": "Charged",
+      "seat": "usao-dc",
+      "teaser": "Su Yuanmiao, 37, of Fujian, China, arrived in the United States late yesterday following extradition from Japan. In addition to the extradition, U.S. Attorney Pirro announced that a superseding indictment was unsealed today in U.S. District Court charging Su and other Chinese nationals with charges that include conspiracy to commit wire fraud, wire fraud, conspiracy to commit money laundering, and aiding and abetting. The co-defendants, all of Fujian, China, include Huang Xingshan, Jiang Wen Jie, and other individuals whose names remain under seal.",
+      "names": [
+        "Su Yuanmiao",
+        "Huang Xingshan",
+        "Jiang Wen Jie"
+      ],
+      "nationality": {
+        "Su Yuanmiao": "a Chinese national",
+        "Huang Xingshan": "a Chinese national",
+        "Jiang Wen Jie": "a Chinese national"
+      },
+      "schemeKey": "dc-su-yuanmiao-scam-center"
     }
   ]
 }
