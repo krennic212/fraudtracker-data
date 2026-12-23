@@ -1,20 +1,12 @@
 {
-  "checkedAt": 1797972485625,
+  "checkedAt": 1797995832134,
   "added": [
-    "Global Wound Care Medical Group, P.C.",
-    "Romulo Ferreira De Oliveira",
-    "Oh-Dabi Properties, LLC",
-    "WGACA, LLC",
-    "DUSTIN MARSHALL YORK",
-    "VINCE CARTER",
-    "STEFAN PILDES",
-    "Jesus Abreu",
-    "Nichols Portland, LLC",
-    "Dos Santos",
-    "Renel Renisha Percentie"
+    "Ibrahim Bashir Abdi",
+    "Muhammad Abdulquadir Omar",
+    "Rashid Naqvi"
   ],
   "enriched": [],
   "laterStages": [],
-  "scanned": 1144,
+  "scanned": 1158,
   "note": "Hourly: justice.gov + seed releases + Invasion Update official voting rows + USDA + HHS/SBA/SSA/IRS/DOL/VA OIG + Idaho AG Medicaid-fraud newsroom + state election-crime newsrooms (AGs, FDLE, SOS; voting releases only) + verified news that cites an official charging paper. Headline-only rows dropped. Named people and named operations kept."
 }
