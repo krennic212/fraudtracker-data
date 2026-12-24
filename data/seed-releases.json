@@ -5223,6 +5223,104 @@
         "Jiang Wen Jie": "a Chinese national"
       },
       "schemeKey": "dc-su-yuanmiao-scam-center"
+    },
+    {
+      "date": "2026-12-23",
+      "link": "https://www.justice.gov/usao-sdin/pr/former-indianapolis-daycare-operator-sentenced-federal-prison-government-program-fraud",
+      "title": "Former Indianapolis Daycare Operator Sentenced to Federal Prison for Government Program Fraud",
+      "stage": "Sentenced",
+      "teaser": "INDIANAPOLIS- Sharon Jackson, 61, of Pendleton, Indiana, has been sentenced to eight months in federal prison, followed by one year of supervised release, after pleading guilty to wire fraud and failure to file a tax return. Jackson was also ordered to pay $664,296.07 in restitution. According to court documents, Jackson devised and executed a scheme to enrich herself by fraudulently obtaining funds through two government programs: the Child Care and Development Fund (CCDF) and the Child and Adult Care Food Program (CACFP).",
+      "names": [
+        "Sharon Jackson"
+      ],
+      "places": {
+        "Sharon Jackson": {
+          "city": "Pendleton, IN",
+          "lat": 40.0048,
+          "lon": -85.745
+        }
+      },
+      "schemeKey": "sdin-sharon-jackson-daycare-fraud",
+      "usdAlleged": 664296
+    },
+    {
+      "date": "2026-12-23",
+      "link": "https://www.justice.gov/usao-sdtx/pr/indian-national-sentenced-elderly-fraud-scheme-while-prison",
+      "title": "Indian national sentenced for elderly fraud scheme while in prison",
+      "stage": "Sentenced",
+      "teaser": "HOUSTON – A 33-year-old man from India who had overstayed his visa in the United States has been ordered to prison for a second time. Sumit Kumar Singh pleaded guilty Oct. 13 to conspiracy to commit mail fraud. U.S. District Judge George C. Hanks Jr. ordered Singh to serve 54 months in federal prison. Singh was originally in the United States on a student visa. However, he had overstayed that visa, was convicted of mail fraud in another scheme that targeted elderly victims, and subject to a final order of removal.",
+      "names": [
+        "Sumit Kumar Singh"
+      ],
+      "places": {
+        "Sumit Kumar Singh": {
+          "city": "Houston, TX",
+          "lat": 29.7604,
+          "lon": -95.3698
+        }
+      },
+      "nationality": {
+        "Sumit Kumar Singh": "a man from India"
+      },
+      "schemeKey": "sdtx-sumit-singh-elder-fraud"
+    },
+    {
+      "date": "2026-12-22",
+      "link": "https://www.justice.gov/usao-ndca/pr/former-oakland-mayor-sheng-thao-thaos-longtime-partner-and-two-local-businessmen-0",
+      "title": "Former Oakland Mayor Sheng Thao, Thao’s Longtime Partner, and Two Local Businessmen Convicted of Bribery and Fraud Offenses",
+      "stage": "Convicted",
+      "teaser": "OAKLAND – A federal jury today convicted Mayor Sheng Thao, her longtime romantic partner Andre Jones, and local businessmen David Trung Duong and Andy Hung Duong of bribery and fraud offenses. The jury convicted the defendants of one count of conspiracy to commit bribery; one count of bribery concerning programs receiving federal funds; one count of conspiracy to commit honest services mail and wire fraud; and two counts of honest services wire fraud.",
+      "names": [
+        "Sheng Thao",
+        "Andre Jones",
+        "David Trung Duong",
+        "Andy Hung Duong"
+      ],
+      "places": {
+        "Sheng Thao": {
+          "city": "Oakland, CA",
+          "lat": 37.8044,
+          "lon": -122.2712
+        },
+        "Andre Jones": {
+          "city": "Oakland, CA",
+          "lat": 37.8044,
+          "lon": -122.2712
+        },
+        "David Trung Duong": {
+          "city": "Oakland, CA",
+          "lat": 37.8044,
+          "lon": -122.2712
+        },
+        "Andy Hung Duong": {
+          "city": "Oakland, CA",
+          "lat": 37.8044,
+          "lon": -122.2712
+        }
+      },
+      "schemeKey": "ndca-thao-bribery-fraud"
+    },
+    {
+      "date": "2026-12-23",
+      "link": "https://www.ice.gov/news/releases/canadian-citizen-falsely-claims-us-citizenship-illegally-voted-us-election",
+      "title": "Canadian citizen falsely claims US citizenship, illegally voted in US election",
+      "stage": "Convicted",
+      "teaser": "WASHINGTON – On Dec. 18, Homeland Security Investigations (HSI) Milwaukee reported the arraignment and conviction of Raymond Coolen, a Canadian citizen, for voter fraud and falsely claiming United States citizenship. Coolen was formerly a lawful permanent resident of the U.S., but following his conviction he was sentenced to removal from the U.S.",
+      "names": [
+        "Raymond Coolen"
+      ],
+      "voting": true,
+      "places": {
+        "Raymond Coolen": {
+          "city": "Milwaukee, WI",
+          "lat": 43.0389,
+          "lon": -87.9065
+        }
+      },
+      "nationality": {
+        "Raymond Coolen": "a Canadian citizen"
+      },
+      "schemeKey": "ice-raymond-coolen-voter-fraud"
     }
   ]
 }
