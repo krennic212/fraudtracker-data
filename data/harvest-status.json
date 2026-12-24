@@ -1,12 +1,12 @@
 {
-  "checkedAt": 1797995832134,
+  "checkedAt": 1798081855001,
   "added": [
-    "Ibrahim Bashir Abdi",
-    "Muhammad Abdulquadir Omar",
-    "Rashid Naqvi"
+    "Sharon Jackson",
+    "Sumit Kumar Singh",
+    "Harold Radford Porter"
   ],
   "enriched": [],
   "laterStages": [],
-  "scanned": 1158,
+  "scanned": 1145,
   "note": "Hourly: justice.gov + seed releases + Invasion Update official voting rows + USDA + HHS/SBA/SSA/IRS/DOL/VA OIG + Idaho AG Medicaid-fraud newsroom + state election-crime newsrooms (AGs, FDLE, SOS; voting releases only) + verified news that cites an official charging paper. Headline-only rows dropped. Named people and named operations kept."
 }
