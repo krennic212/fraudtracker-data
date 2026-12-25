@@ -29310,5 +29310,29 @@
     "schemeId": "harvest-https-www-ice-gov-news-releases-canadian-citizen-3d18b5020b-ice-raymond-coolen-voter-fraud",
     "nationality": "a Canadian citizen",
     "stage": "Convicted"
+  },
+  {
+    "name": "Farmers Overview Agricultural Coexistence Commodity Credit Corporation",
+    "city": "Phoenix, AZ",
+    "crime": "USDA Announces Site Location for New World Screwworm Sterile Insect Dispersal Facility in Douglas, Arizona",
+    "usa": "USDA Announces Site Location for New World Screwworm Sterile Insect Dispersal Facility in Douglas, Arizona",
+    "foreign": "Not stated in post",
+    "picked": "12/23/2026",
+    "entered": "Amount not stated",
+    "office": "USDAnews",
+    "id": "harvest-https-www-usda-gov-about-usda-news-press-release-c39bb9adf8",
+    "when": "2026-12-23",
+    "text": "USDA Announces Site Location for New World Screwworm Sterile Insect Dispersal Facility in Douglas, Arizona. USDA Announces Site Location for New World Screwworm Sterile Insect Dispersal Facility in Douglas, Arizona | USDA Skip to main content Skip to main content An official website of the United States government Here's how you know Here's how you know News Blog Employee Resources Official websites use .gov A .gov Website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock ( A Lock Locked padlock icon ) or https:// means you’ve safely connected to the .gov website. Share sensitive information only on official, secure websites. U.S. Department of Agriculture Menu U.S. Department of Agriculture \" id=\"anch_1191\"> Home Food About Food Providing a safety net for millions of Americans who are food-insecure and for developing and promoting dietary Source: official USDA press. Charges are allegations unless the page says convicted or a guilty plea. Presence not stated unless the page says so.",
+    "photo": "",
+    "via": "USDA press",
+    "sourceUrl": "https://www.usda.gov/about-usda/news/press-releases/2026/12/23/usda-announces-site-location-new-world-screwworm-sterile-insect-dispersal-facility-douglas-arizona",
+    "voting": false,
+    "origin": "WIC / child nutrition",
+    "confirmedBy": "DOJ",
+    "lat": 33.4484,
+    "lon": -112.074,
+    "presence": "not_stated",
+    "scheme": "Farmers Overview Agricultural Coexistence Commodity Credit Corporation",
+    "schemeId": "harvest-https-www-usda-gov-about-usda-news-press-release-b616b2a832"
   }
 ]
