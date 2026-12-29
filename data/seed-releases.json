@@ -5321,6 +5321,53 @@
         "Raymond Coolen": "a Canadian citizen"
       },
       "schemeKey": "ice-raymond-coolen-voter-fraud"
+    },
+    {
+      "date": "2026-12-28",
+      "link": "https://www.justice.gov/opa/pr/georgian-national-pleads-guilty-money-laundering-connection-operation-gold-rush",
+      "title": "Georgian National Pleads Guilty to Money Laundering in Connection with Operation Gold Rush",
+      "stage": "Pleaded guilty",
+      "seat": "usao-sdfl",
+      "teaser": "A Georgian national pleaded guilty today in the Southern District of Florida to charges originating out of the District of New Hampshire arising from a nearly $3 billion health care fraud scheme. According to court documents, Goga Danelia, 37, of the country of Georgia, pleaded guilty to conspiring to commit money laundering in connection with a nationwide health care fraud scheme in which nearly $3 billion in fraudulent claims were submitted to Medicare for durable medical equipment (DME). As a result of the claims, Medicare and Medicare Supplemental Insurers paid at least approximately $12.5 million to Centennial Med Supply LLC (Centennial), a fraudulent DME company linked to Danelia and his co-conspirator.",
+      "names": [
+        "Goga Danelia"
+      ],
+      "places": {
+        "Goga Danelia": {
+          "city": "Miami, FL",
+          "lat": 25.7617,
+          "lon": -80.1918
+        }
+      },
+      "nationality": {
+        "Goga Danelia": "a Georgian national"
+      },
+      "schemeKey": "opa-danelia-operation-gold-rush"
+    },
+    {
+      "date": "2026-12-28",
+      "link": "https://www.justice.gov/usao-vt/pr/company-and-individuals-pay-75000-resolve-civil-fraud-allegations-related-pandemic-loan",
+      "title": "Company and Individuals to Pay $75,000 to Resolve Civil Fraud Allegations Related to Pandemic Loan",
+      "stage": "Civil settlement",
+      "teaser": "BURLINGTON – The Office of the United States Attorney for the District of Vermont announced that Jen Daniels Consulting LLC (“JDC”), its owner, Jennifer Daniels, and Herrick Fox, will pay $75,000 to resolve allegations that they violated the False Claims Act by misusing funds procured through the Paycheck Protection Program (PPP). According to the settlement agreement, JDC, through Ms. Daniels, obtained two PPP loans by submitting loan applications, which the government contends included inflated income.",
+      "names": [
+        "Jennifer Daniels",
+        "Herrick Fox"
+      ],
+      "places": {
+        "Jennifer Daniels": {
+          "city": "Burlington, VT",
+          "lat": 44.4759,
+          "lon": -73.2121
+        },
+        "Herrick Fox": {
+          "city": "Burlington, VT",
+          "lat": 44.4759,
+          "lon": -73.2121
+        }
+      },
+      "schemeKey": "vt-jen-daniels-ppp-fca",
+      "usdAlleged": 75000
     }
   ]
 }
