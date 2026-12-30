@@ -5368,6 +5368,31 @@
       },
       "schemeKey": "vt-jen-daniels-ppp-fca",
       "usdAlleged": 75000
+    },
+    {
+      "date": "2026-12-29",
+      "link": "https://www.justice.gov/usao-ndtx/pr/appeals-rejected-former-tv-news-anchor-stephanie-hockridge-and-husband-nathan-reis",
+      "title": "Appeals rejected for former TV news anchor Stephanie Hockridge and husband Nathan Reis, architects of a $65 million fraud on the Paycheck Protection Program",
+      "stage": "Sentenced",
+      "teaser": "Federal courts have repeatedly rejected challenges brought by Stephanie Hockridge and Nathan Reis, upholding their convictions, prison sentences, restitution obligations, and post-conviction asset recovery efforts arising from a massive scheme to defraud the federal Paycheck Protection Program. In late 2025, Hockridge was convicted by a federal jury of conspiracy to commit wire fraud and sentenced to 120 months in federal prison. Reis pleaded guilty to conspiracy to commit wire fraud and likewise received a 120-month sentence. The district court ordered restitution exceeding $66 million, including more than $63 million owed to the U.S. Small Business Administration.",
+      "names": [
+        "Stephanie Hockridge",
+        "Nathan Reis"
+      ],
+      "places": {
+        "Stephanie Hockridge": {
+          "city": "Dallas, TX",
+          "lat": 32.7767,
+          "lon": -96.797
+        },
+        "Nathan Reis": {
+          "city": "Dallas, TX",
+          "lat": 32.7767,
+          "lon": -96.797
+        }
+      },
+      "schemeKey": "ndtx-hockridge-reis-blueacorn-ppp",
+      "usdAlleged": 65600000
     }
   ]
 }
