@@ -29583,5 +29583,29 @@
     "presence": "not_stated",
     "scheme": "Jeffry Jocksan Oviedo Cerdas",
     "schemeId": "harvest-https-www-justice-gov-usao-mdfl-pr-costa-rican-n-0b89d30abd"
+  },
+  {
+    "name": "Liang Ping Chen",
+    "city": "Wichita, KS",
+    "crime": "USAO-KS moves to denaturalize Chinese immigrant over falsified identity",
+    "usa": "USAO-KS moves to denaturalize Chinese immigrant over falsified identity",
+    "foreign": "Not stated in post",
+    "picked": "12/31/2026",
+    "entered": "Amount not stated",
+    "office": "TheJusticeDept",
+    "id": "harvest-https-www-justice-gov-usao-ks-pr-usao-ks-moves-d-a8a8c6fa31",
+    "when": "2026-12-31",
+    "text": "USAO-KS moves to denaturalize Chinese immigrant over falsified identity. WICHITA, KAN. — The U.S. Attorney’s Office for the District of Kansas (USAO-KS) seeks the denaturalization of a Chinese immigrant who allegedly used a false identity to become a United States citizen after he had received a deportation order. USAO-KS filed a civil action against Liang Ping Chen a/k/a Yi Hai Chen of Fort Scott, Kansas, to revoke his naturalized U.S. citizenship. The government alleges the defendant attained his naturalization unlawfully by misrepresenting and concealing relevant information in applying to naturalize. Under the Immigration and Nationality Act, a naturalized U.S. citizen’s citizenship may be revoked, and certificate of naturalization canceled, if the naturalization was illegally procured or procured by concealment of a material fact or by willful misrepresent Source: official Justice Department press. Charges are allegations unless the page says convicted or a guilty plea. Presence not stated unless the page says so.",
+    "photo": "",
+    "via": "DOJ press feed",
+    "sourceUrl": "https://www.justice.gov/usao-ks/pr/usao-ks-moves-denaturalize-chinese-immigrant-over-falsified-identity",
+    "voting": false,
+    "origin": "Visa / immigration status",
+    "confirmedBy": "DOJ",
+    "lat": 37.6872,
+    "lon": -97.3301,
+    "presence": "not_stated",
+    "scheme": "Liang Ping Chen",
+    "schemeId": "harvest-https-www-justice-gov-usao-ks-pr-usao-ks-moves-d-1cd84f91e4"
   }
 ]
