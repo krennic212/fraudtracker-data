@@ -5393,6 +5393,18 @@
       },
       "schemeKey": "ndtx-hockridge-reis-blueacorn-ppp",
       "usdAlleged": 65600000
+    },
+    {
+      "date": "2026-12-31",
+      "link": "https://www.justice.gov/usao-ndok/pr/former-ottawa-tribe-employee-sentenced-federal-prison-embezzling-more-105000",
+      "title": "Former Ottawa Tribe Employee Sentenced to Federal Prison for Embezzling More Than $105,000",
+      "stage": "Sentenced",
+      "teaser": "TULSA, Okla. – Terril Massey, 59, of Wyandotte, Oklahoma, a former employee of the Ottawa Tribe of Oklahoma, was sentenced Wednesday in federal court for embezzling more than $105,000 from the Tribe through a nearly two years-long fraud scheme. Terril Massey was sentenced by United States District Judge Sara E. Hill to four months in federal prison followed by four months of home detention and five years of supervised release. The Court also ordered Massey to pay $105,487.14 in restitution to the Ottawa Tribe of Oklahoma. According to court documents, Massey worked as an accountant for the Ottawa Tribe of Oklahoma from approximately 2006 until September 2023. From October 2021 through September 2023, Massey embezzled approximately $105,487 by issuing at least 57 unauthorized checks to herself, forging signatures, and altering accounting records in an effort to conceal the thefts.",
+      "names": [
+        "Terril Massey"
+      ],
+      "schemeKey": "ndok-massey-ottawa-tribe",
+      "usdAlleged": 105487
     }
   ]
 }
