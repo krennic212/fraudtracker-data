@@ -17325,7 +17325,10 @@
     "lon": -78.6382,
     "presence": "not_stated",
     "scheme": "Tiffany Moody",
-    "schemeId": "harvest-https-www-justice-gov-usao-ednc-pr-north-carolin-0ec3d72eb1"
+    "schemeId": "harvest-https-www-justice-gov-usao-ednc-pr-north-carolin-0ec3d72eb1",
+    "additionalSourceUrls": [
+      "https://www.justice.gov/usao-ednc/pr/pandemic-tax-fraud-scheme-lands-two-more-robeson-county-tax-preparers-federal-prison"
+    ]
   },
   {
     "name": "Shaneen Ray",
@@ -17349,7 +17352,10 @@
     "lon": -78.6382,
     "presence": "not_stated",
     "scheme": "Shaneen Ray",
-    "schemeId": "harvest-https-www-justice-gov-usao-ednc-pr-north-carolin-0ec3d72eb1"
+    "schemeId": "harvest-https-www-justice-gov-usao-ednc-pr-north-carolin-0ec3d72eb1",
+    "additionalSourceUrls": [
+      "https://www.justice.gov/usao-ednc/pr/pandemic-tax-fraud-scheme-lands-two-more-robeson-county-tax-preparers-federal-prison"
+    ]
   },
   {
     "name": "Sylvia Swindell",
@@ -17373,7 +17379,10 @@
     "lon": -78.6382,
     "presence": "not_stated",
     "scheme": "Sylvia Swindell",
-    "schemeId": "harvest-https-www-justice-gov-usao-ednc-pr-north-carolin-0ec3d72eb1"
+    "schemeId": "harvest-https-www-justice-gov-usao-ednc-pr-north-carolin-0ec3d72eb1",
+    "additionalSourceUrls": [
+      "https://www.justice.gov/usao-ednc/pr/pandemic-tax-fraud-scheme-lands-two-more-robeson-county-tax-preparers-federal-prison"
+    ]
   },
   {
     "name": "Katrena Stanback",
@@ -17397,7 +17406,10 @@
     "lon": -78.6382,
     "presence": "not_stated",
     "scheme": "Katrena Stanback",
-    "schemeId": "harvest-https-www-justice-gov-usao-ednc-pr-north-carolin-0ec3d72eb1"
+    "schemeId": "harvest-https-www-justice-gov-usao-ednc-pr-north-carolin-0ec3d72eb1",
+    "additionalSourceUrls": [
+      "https://www.justice.gov/usao-ednc/pr/pandemic-tax-fraud-scheme-lands-two-more-robeson-county-tax-preparers-federal-prison"
+    ]
   },
   {
     "name": "Simeon Bakare",
@@ -21376,7 +21388,10 @@
     "presence": "not_stated",
     "scheme": "Whitnee Leach",
     "schemeId": "harvest-https-www-justice-gov-opa-pr-north-carolina-retu-98813f61a4",
-    "stage": "Sentenced"
+    "stage": "Sentenced",
+    "additionalSourceUrls": [
+      "https://www.justice.gov/usao-ednc/pr/pandemic-tax-fraud-scheme-lands-two-more-robeson-county-tax-preparers-federal-prison"
+    ]
   },
   {
     "name": "Jeannie Negron",
@@ -21401,7 +21416,10 @@
     "presence": "not_stated",
     "scheme": "Jeannie Negron",
     "schemeId": "harvest-https-www-justice-gov-opa-pr-north-carolina-retu-98813f61a4",
-    "stage": "Sentenced"
+    "stage": "Sentenced",
+    "additionalSourceUrls": [
+      "https://www.justice.gov/usao-ednc/pr/pandemic-tax-fraud-scheme-lands-two-more-robeson-county-tax-preparers-federal-prison"
+    ]
   },
   {
     "name": "Kenneth G. Shoemaker II",
@@ -26433,150 +26451,6 @@
     "presence": "not_stated",
     "scheme": "Tami Fincher",
     "schemeId": "harvest-https-www-justice-gov-usao-mdga-pr-former-edison-694dae5a5a"
-  },
-  {
-    "name": "Whitnee Leach",
-    "city": "Raleigh, NC",
-    "crime": "Pandemic Tax Fraud Scheme Lands Two More Robeson County Tax Preparers in Federal Prison",
-    "usa": "Pandemic Tax Fraud Scheme Lands Two More Robeson County Tax Preparers in Federal Prison",
-    "foreign": "Not stated in post",
-    "picked": "12/15/2026",
-    "entered": "Amount not stated",
-    "office": "TheJusticeDept",
-    "id": "harvest-https-www-justice-gov-usao-ednc-pr-pandemic-tax--9cb40394e4",
-    "when": "2026-12-15",
-    "text": "Pandemic Tax Fraud Scheme Lands Two More Robeson County Tax Preparers in Federal Prison. As posted for this defendant: Whitnee Leach, 39, was sentenced to over three and half years in federal prison and ordered to pay a forfeiture money judgment of almost $14 million. WILMINGTON, N.C.– A federal judge sentenced two Robeson County women to prison for conspiring to prepare false tax returns claiming fraudulent refunds based on COVID-19 tax credits and for assisting in the preparation of fake returns. Whitnee Leach, 39, was sentenced to over three and half years in federal prison and ordered to pay a forfeiture money judgment of almost $14 million. Jeannie Negron, 42, was sentenced to six months in federal prison, and ordered to pay a forfeiture money judgment to over $73,000. Six other return preparers have already pleaded guilty and been sentenced for their roles in the same fraud scheme. Nejlai Mitchell owned and operated tax return preparation offices out of Lumberton and Hope Mills. From April 2022 through May 2023, Mitchell and seven employees, inclu Source: official Justice Department press. Charges are allegations unless the page says convicted or a guilty plea. Presence not stated unless the page says so.",
-    "photo": "",
-    "via": "DOJ press feed",
-    "sourceUrl": "https://www.justice.gov/usao-ednc/pr/pandemic-tax-fraud-scheme-lands-two-more-robeson-county-tax-preparers-federal-prison",
-    "voting": false,
-    "origin": "Federal program (see release)",
-    "confirmedBy": "DOJ",
-    "lat": 35.7796,
-    "lon": -78.6382,
-    "presence": "not_stated",
-    "scheme": "Whitnee Leach",
-    "schemeId": "harvest-https-www-justice-gov-usao-ednc-pr-pandemic-tax--a8ed4ed3b8"
-  },
-  {
-    "name": "Jeannie Negron",
-    "city": "Raleigh, NC",
-    "crime": "Pandemic Tax Fraud Scheme Lands Two More Robeson County Tax Preparers in Federal Prison",
-    "usa": "Pandemic Tax Fraud Scheme Lands Two More Robeson County Tax Preparers in Federal Prison",
-    "foreign": "Not stated in post",
-    "picked": "12/15/2026",
-    "entered": "Amount not stated",
-    "office": "TheJusticeDept",
-    "id": "harvest-https-www-justice-gov-usao-ednc-pr-pandemic-tax--a5607e5c1f",
-    "when": "2026-12-15",
-    "text": "Pandemic Tax Fraud Scheme Lands Two More Robeson County Tax Preparers in Federal Prison. As posted for this defendant: Jeannie Negron, 42, was sentenced to six months in federal prison, and ordered to pay a forfeiture money judgment to over $73,000. Six other return preparers have already pleaded guilty and been sentenced for their roles in the same fraud scheme. Nejlai Mitchell owned and operated tax return preparation offices out of Lumberton and Hope Mills. From April 2022 through May 2023, Mitchell and seven employees, including Leach and Negron, filed fake tax returns seeking fraudulent refunds by exploiting paid sick and family leave credits, a credit passed by Congress to aid struggling businesses during the COVID-19 global pandemic. As a result, the IRS paid almost $14 million in fraudulent tax refun WILMINGTON, N.C.– A federal judge sentenced two Robeson County women to prison for conspiring to prepare false tax returns claiming fraudulent refunds based on COVID-19 tax credits and for assisting in the preparation of fake returns. Whitnee Leach, 39, was sentenced to over three and half years in federal prison and ordered to pay a forfeiture money judgment of almost $14 million. Jeannie Negron, 42, was sentenced to six months in federal prison, and ordered to pay a forfeiture money judgment to over $73,000. Six other return preparers have already pleaded guilty and been sentenced for their roles in the same fraud scheme. Nejlai Mitchell owned and operated tax return preparation offices out of Lumberton and Hope Mills. From April 2022 through May 2023, Mitchell and seven employees, inclu Source: official Justice Department press. Charges are allegations unless the page says convicted or a guilty plea. Presence not stated unless the page says so.",
-    "photo": "",
-    "via": "DOJ press feed",
-    "sourceUrl": "https://www.justice.gov/usao-ednc/pr/pandemic-tax-fraud-scheme-lands-two-more-robeson-county-tax-preparers-federal-prison",
-    "voting": false,
-    "origin": "Federal program (see release)",
-    "confirmedBy": "DOJ",
-    "lat": 35.7796,
-    "lon": -78.6382,
-    "presence": "not_stated",
-    "scheme": "Jeannie Negron",
-    "schemeId": "harvest-https-www-justice-gov-usao-ednc-pr-pandemic-tax--a8ed4ed3b8"
-  },
-  {
-    "name": "Tiffany Moody",
-    "city": "Raleigh, NC",
-    "crime": "Pandemic Tax Fraud Scheme Lands Two More Robeson County Tax Preparers in Federal Prison",
-    "usa": "Pandemic Tax Fraud Scheme Lands Two More Robeson County Tax Preparers in Federal Prison",
-    "foreign": "Not stated in post",
-    "picked": "12/15/2026",
-    "entered": "Amount not stated",
-    "office": "TheJusticeDept",
-    "id": "harvest-https-www-justice-gov-usao-ednc-pr-pandemic-tax--9428ba3a06",
-    "when": "2026-12-15",
-    "text": "Pandemic Tax Fraud Scheme Lands Two More Robeson County Tax Preparers in Federal Prison. As posted for this defendant: Tiffany Moody to over two years. On July 8, 2026, the Court sentenced WILMINGTON, N.C.– A federal judge sentenced two Robeson County women to prison for conspiring to prepare false tax returns claiming fraudulent refunds based on COVID-19 tax credits and for assisting in the preparation of fake returns. Whitnee Leach, 39, was sentenced to over three and half years in federal prison and ordered to pay a forfeiture money judgment of almost $14 million. Jeannie Negron, 42, was sentenced to six months in federal prison, and ordered to pay a forfeiture money judgment to over $73,000. Six other return preparers have already pleaded guilty and been sentenced for their roles in the same fraud scheme. Nejlai Mitchell owned and operated tax return preparation offices out of Lumberton and Hope Mills. From April 2022 through May 2023, Mitchell and seven employees, inclu Source: official Justice Department press. Charges are allegations unless the page says convicted or a guilty plea. Presence not stated unless the page says so.",
-    "photo": "",
-    "via": "DOJ press feed",
-    "sourceUrl": "https://www.justice.gov/usao-ednc/pr/pandemic-tax-fraud-scheme-lands-two-more-robeson-county-tax-preparers-federal-prison",
-    "voting": false,
-    "origin": "Federal program (see release)",
-    "confirmedBy": "DOJ",
-    "lat": 35.7796,
-    "lon": -78.6382,
-    "presence": "not_stated",
-    "scheme": "Tiffany Moody",
-    "schemeId": "harvest-https-www-justice-gov-usao-ednc-pr-pandemic-tax--a8ed4ed3b8"
-  },
-  {
-    "name": "Shaneen Ray",
-    "city": "Raleigh, NC",
-    "crime": "Pandemic Tax Fraud Scheme Lands Two More Robeson County Tax Preparers in Federal Prison",
-    "usa": "Pandemic Tax Fraud Scheme Lands Two More Robeson County Tax Preparers in Federal Prison",
-    "foreign": "Not stated in post",
-    "picked": "12/15/2026",
-    "entered": "Amount not stated",
-    "office": "TheJusticeDept",
-    "id": "harvest-https-www-justice-gov-usao-ednc-pr-pandemic-tax--befc5b3928",
-    "when": "2026-12-15",
-    "text": "Pandemic Tax Fraud Scheme Lands Two More Robeson County Tax Preparers in Federal Prison. As posted for this defendant: Shaneen Ray and Eyoubo McBurney to 18 months each, and sentenced WILMINGTON, N.C.– A federal judge sentenced two Robeson County women to prison for conspiring to prepare false tax returns claiming fraudulent refunds based on COVID-19 tax credits and for assisting in the preparation of fake returns. Whitnee Leach, 39, was sentenced to over three and half years in federal prison and ordered to pay a forfeiture money judgment of almost $14 million. Jeannie Negron, 42, was sentenced to six months in federal prison, and ordered to pay a forfeiture money judgment to over $73,000. Six other return preparers have already pleaded guilty and been sentenced for their roles in the same fraud scheme. Nejlai Mitchell owned and operated tax return preparation offices out of Lumberton and Hope Mills. From April 2022 through May 2023, Mitchell and seven employees, inclu Source: official Justice Department press. Charges are allegations unless the page says convicted or a guilty plea. Presence not stated unless the page says so.",
-    "photo": "",
-    "via": "DOJ press feed",
-    "sourceUrl": "https://www.justice.gov/usao-ednc/pr/pandemic-tax-fraud-scheme-lands-two-more-robeson-county-tax-preparers-federal-prison",
-    "voting": false,
-    "origin": "Federal program (see release)",
-    "confirmedBy": "DOJ",
-    "lat": 35.7796,
-    "lon": -78.6382,
-    "presence": "not_stated",
-    "scheme": "Shaneen Ray",
-    "schemeId": "harvest-https-www-justice-gov-usao-ednc-pr-pandemic-tax--a8ed4ed3b8"
-  },
-  {
-    "name": "Sylvia Swindell",
-    "city": "Raleigh, NC",
-    "crime": "Pandemic Tax Fraud Scheme Lands Two More Robeson County Tax Preparers in Federal Prison",
-    "usa": "Pandemic Tax Fraud Scheme Lands Two More Robeson County Tax Preparers in Federal Prison",
-    "foreign": "Not stated in post",
-    "picked": "12/15/2026",
-    "entered": "Amount not stated",
-    "office": "TheJusticeDept",
-    "id": "harvest-https-www-justice-gov-usao-ednc-pr-pandemic-tax--f822ad5892",
-    "when": "2026-12-15",
-    "text": "Pandemic Tax Fraud Scheme Lands Two More Robeson County Tax Preparers in Federal Prison. As posted for this defendant: Sylvia Swindell to 16 months. On July 9, 2026, the Court sentenced WILMINGTON, N.C.– A federal judge sentenced two Robeson County women to prison for conspiring to prepare false tax returns claiming fraudulent refunds based on COVID-19 tax credits and for assisting in the preparation of fake returns. Whitnee Leach, 39, was sentenced to over three and half years in federal prison and ordered to pay a forfeiture money judgment of almost $14 million. Jeannie Negron, 42, was sentenced to six months in federal prison, and ordered to pay a forfeiture money judgment to over $73,000. Six other return preparers have already pleaded guilty and been sentenced for their roles in the same fraud scheme. Nejlai Mitchell owned and operated tax return preparation offices out of Lumberton and Hope Mills. From April 2022 through May 2023, Mitchell and seven employees, inclu Source: official Justice Department press. Charges are allegations unless the page says convicted or a guilty plea. Presence not stated unless the page says so.",
-    "photo": "",
-    "via": "DOJ press feed",
-    "sourceUrl": "https://www.justice.gov/usao-ednc/pr/pandemic-tax-fraud-scheme-lands-two-more-robeson-county-tax-preparers-federal-prison",
-    "voting": false,
-    "origin": "Federal program (see release)",
-    "confirmedBy": "DOJ",
-    "lat": 35.7796,
-    "lon": -78.6382,
-    "presence": "not_stated",
-    "scheme": "Sylvia Swindell",
-    "schemeId": "harvest-https-www-justice-gov-usao-ednc-pr-pandemic-tax--a8ed4ed3b8"
-  },
-  {
-    "name": "Katrena Stanback",
-    "city": "Raleigh, NC",
-    "crime": "Pandemic Tax Fraud Scheme Lands Two More Robeson County Tax Preparers in Federal Prison",
-    "usa": "Pandemic Tax Fraud Scheme Lands Two More Robeson County Tax Preparers in Federal Prison",
-    "foreign": "Not stated in post",
-    "picked": "12/15/2026",
-    "entered": "Amount not stated",
-    "office": "TheJusticeDept",
-    "id": "harvest-https-www-justice-gov-usao-ednc-pr-pandemic-tax--5a577836f4",
-    "when": "2026-12-15",
-    "text": "Pandemic Tax Fraud Scheme Lands Two More Robeson County Tax Preparers in Federal Prison. As posted for this defendant: Katrena Stanback to six months. “ WILMINGTON, N.C.– A federal judge sentenced two Robeson County women to prison for conspiring to prepare false tax returns claiming fraudulent refunds based on COVID-19 tax credits and for assisting in the preparation of fake returns. Whitnee Leach, 39, was sentenced to over three and half years in federal prison and ordered to pay a forfeiture money judgment of almost $14 million. Jeannie Negron, 42, was sentenced to six months in federal prison, and ordered to pay a forfeiture money judgment to over $73,000. Six other return preparers have already pleaded guilty and been sentenced for their roles in the same fraud scheme. Nejlai Mitchell owned and operated tax return preparation offices out of Lumberton and Hope Mills. From April 2022 through May 2023, Mitchell and seven employees, inclu Source: official Justice Department press. Charges are allegations unless the page says convicted or a guilty plea. Presence not stated unless the page says so.",
-    "photo": "",
-    "via": "DOJ press feed",
-    "sourceUrl": "https://www.justice.gov/usao-ednc/pr/pandemic-tax-fraud-scheme-lands-two-more-robeson-county-tax-preparers-federal-prison",
-    "voting": false,
-    "origin": "Federal program (see release)",
-    "confirmedBy": "DOJ",
-    "lat": 35.7796,
-    "lon": -78.6382,
-    "presence": "not_stated",
-    "scheme": "Katrena Stanback",
-    "schemeId": "harvest-https-www-justice-gov-usao-ednc-pr-pandemic-tax--a8ed4ed3b8"
   },
   {
     "name": "James Shuford Price III",

@@ -41,7 +41,7 @@ export function releaseSlug(url) {
   }
 }
 
-export function dedupeRows(rows) {
+function dedupeOrdinaryRows(rows) {
   const out = [];
   const merged = [];
   const seen = new Map(); // key -> kept row
@@ -84,6 +84,77 @@ export function dedupeRows(rows) {
     out.push(row);
   }
   return { rows: out, merged };
+}
+
+// Krennic 2027-01-01: explicit merges of the same sentencing across two official releases.
+const MERGES = JSON.parse(readFileSync(fileURLToPath(new URL("../data/merged-duplicates.json", import.meta.url)), "utf8")).rows;
+
+export function approvedMergeFor(row) {
+  if (!row) return null;
+  const n = nameKey(row.name);
+  const u = urlKey(row.sourceUrl);
+  return MERGES.find((m) => nameKey(m.name) === n && (urlKey(m.keepSourceUrl) === u || urlKey(m.duplicateSourceUrl) === u)) || null;
+}
+
+export function approvedMergeAlreadyListed(existing, row) {
+  const m = approvedMergeFor(row);
+  return Boolean(m && existing.some((e) => approvedMergeFor(e) === m));
+}
+
+function mergeApproved(rows, merged) {
+  const drop = new Set();
+  const replacements = new Map();
+  for (const m of MERGES) {
+    const idx = rows.flatMap((r, i) => (approvedMergeFor(r) === m ? [i] : []));
+    if (idx.length === 0) continue;
+    const preferred = idx.find((i) => urlKey(rows[i].sourceUrl) === urlKey(m.keepSourceUrl));
+    const keptIndex = preferred ?? idx[0];
+    const kept = rows[keptIndex];
+    const others = idx.filter((i) => i !== keptIndex);
+    const additional = [...(kept.additionalSourceUrls || [])];
+    for (const i of others) {
+      for (const u of [rows[i].sourceUrl, ...(rows[i].additionalSourceUrls || [])]) {
+        if (u && urlKey(u) !== urlKey(kept.sourceUrl) && !additional.some((a) => urlKey(a) === urlKey(u))) additional.push(u);
+      }
+      drop.add(i);
+      merged.push({ name: rows[i].name, kept: kept.sourceUrl, dropped: rows[i].sourceUrl, why: "same person, same sentencing in another official release" });
+    }
+    if (others.length) {
+      const next = { ...kept };
+      if (additional.length) next.additionalSourceUrls = additional;
+      if (!next.stage) {
+        const staged = others.map((i) => rows[i]).find((r) => r.stage);
+        if (staged) next.stage = staged.stage;
+      }
+      replacements.set(keptIndex, next);
+    }
+  }
+  // Keep the position of each person's first appearance.
+  const firstPos = new Map();
+  for (const [keptIndex] of replacements) {
+    const m = approvedMergeFor(rows[keptIndex]);
+    const first = rows.findIndex((r) => approvedMergeFor(r) === m);
+    firstPos.set(first, keptIndex);
+  }
+  const out = [];
+  const moved = new Set([...firstPos].filter(([a, b]) => a !== b).map(([, b]) => b));
+  rows.forEach((r, i) => {
+    if (firstPos.has(i)) {
+      const k = firstPos.get(i);
+      out.push(replacements.get(k));
+      return;
+    }
+    if (drop.has(i) || moved.has(i)) return;
+    out.push(r);
+  });
+  return out;
+}
+
+export function dedupeRows(rows) {
+  const merged = [];
+  const combined = mergeApproved(rows, merged);
+  const result = dedupeOrdinaryRows(combined);
+  return { rows: result.rows, merged: [...merged, ...result.merged] };
 }
 
 /** Each schemeId's dollars counted once, however many co-defendant rows it has. */

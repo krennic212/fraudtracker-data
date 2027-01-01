@@ -1,0 +1,35 @@
+{
+  "_note": "Krennic-approved 2027-01-01: the same person's same sentencing reported by two official releases. The kept row retains both official sources. Only these exact name + source pairs merge. Harold Radford Porter and Rashid Naqvi keep both separate stage rows.",
+  "rows": [
+    {
+      "name": "Tiffany Moody",
+      "keepSourceUrl": "https://www.justice.gov/usao-ednc/pr/north-carolina-tax-return-cheater-sentenced-almost-24-million-covid-fraud-scheme",
+      "duplicateSourceUrl": "https://www.justice.gov/usao-ednc/pr/pandemic-tax-fraud-scheme-lands-two-more-robeson-county-tax-preparers-federal-prison"
+    },
+    {
+      "name": "Shaneen Ray",
+      "keepSourceUrl": "https://www.justice.gov/usao-ednc/pr/north-carolina-tax-return-cheater-sentenced-almost-24-million-covid-fraud-scheme",
+      "duplicateSourceUrl": "https://www.justice.gov/usao-ednc/pr/pandemic-tax-fraud-scheme-lands-two-more-robeson-county-tax-preparers-federal-prison"
+    },
+    {
+      "name": "Sylvia Swindell",
+      "keepSourceUrl": "https://www.justice.gov/usao-ednc/pr/north-carolina-tax-return-cheater-sentenced-almost-24-million-covid-fraud-scheme",
+      "duplicateSourceUrl": "https://www.justice.gov/usao-ednc/pr/pandemic-tax-fraud-scheme-lands-two-more-robeson-county-tax-preparers-federal-prison"
+    },
+    {
+      "name": "Katrena Stanback",
+      "keepSourceUrl": "https://www.justice.gov/usao-ednc/pr/north-carolina-tax-return-cheater-sentenced-almost-24-million-covid-fraud-scheme",
+      "duplicateSourceUrl": "https://www.justice.gov/usao-ednc/pr/pandemic-tax-fraud-scheme-lands-two-more-robeson-county-tax-preparers-federal-prison"
+    },
+    {
+      "name": "Whitnee Leach",
+      "keepSourceUrl": "https://www.justice.gov/opa/pr/north-carolina-return-preparers-sentenced-prison-pandemic-relief-fraud-scheme",
+      "duplicateSourceUrl": "https://www.justice.gov/usao-ednc/pr/pandemic-tax-fraud-scheme-lands-two-more-robeson-county-tax-preparers-federal-prison"
+    },
+    {
+      "name": "Jeannie Negron",
+      "keepSourceUrl": "https://www.justice.gov/opa/pr/north-carolina-return-preparers-sentenced-prison-pandemic-relief-fraud-scheme",
+      "duplicateSourceUrl": "https://www.justice.gov/usao-ednc/pr/pandemic-tax-fraud-scheme-lands-two-more-robeson-county-tax-preparers-federal-prison"
+    }
+  ]
+}

@@ -23,7 +23,7 @@ import {
   tidyName,
 } from "./harvest-parse.mjs";
 import { rowId, schemeIdFor } from "./ledger-id.mjs";
-import { nameKey } from "./ledger-dedupe.mjs";
+import { nameKey, approvedMergeAlreadyListed } from "./ledger-dedupe.mjs";
 import { readStateSources, stateDefendants, stateStage, stateGeo, BROWSER_UA } from "./state-sources.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
@@ -1163,6 +1163,8 @@ export function ingest(existing, have, added, item, office) {
       }
       continue;
     }
+    // Krennic 2027-01-01: a listed person whose same sentencing was merged stays one row.
+    if (approvedMergeAlreadyListed(existing, row)) continue;
     if (laterStageUpdate(existing, row, item, rows.length)) continue;
     if (alreadyListedVoter(existing, row)) continue;
     if (samePersonRecent(existing, row)) continue;
