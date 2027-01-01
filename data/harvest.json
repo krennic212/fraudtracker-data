@@ -29607,5 +29607,29 @@
     "presence": "not_stated",
     "scheme": "Liang Ping Chen",
     "schemeId": "harvest-https-www-justice-gov-usao-ks-pr-usao-ks-moves-d-1cd84f91e4"
+  },
+  {
+    "name": "In September",
+    "city": "Los Angeles, CA",
+    "crime": "U.S. Attorney’s Office Highlights 10 of Its Most Significant Law Enforcement Accomplishments of 2026",
+    "usa": "U.S. Attorney’s Office Highlights 10 of Its Most Significant Law Enforcement Accomplishments of 2026",
+    "foreign": "Not stated in post",
+    "picked": "12/31/2026",
+    "entered": "Amount not stated",
+    "office": "TheJusticeDept",
+    "id": "harvest-https-www-justice-gov-usao-cdca-pr-us-attorneys--e78b47ad91",
+    "when": "2026-12-31",
+    "text": "U.S. Attorney’s Office Highlights 10 of Its Most Significant Law Enforcement Accomplishments of 2026. LOS ANGELES – The United States Attorney’s Office for the Central District of California today highlighted 10 of its most significant and impactful law enforcement accomplishments of 2026, including prosecutions involving approximately $2 billion in allegedly fraudulent health care claims, 76 arrests across four major public safety operations, a $549.5 million civil fraud settlement, and prosecutions targeting threats to national security. “My office is using every available federal tool to combat violent crime, protect American taxpayers, and defend our national security,” said First Assistant United States Attorney Bill Essayli. “Together with our law enforcement partners, we will build on the success of 2026 and continue to hold accountable those who violate federal law and threaten the Source: official Justice Department press. Charges are allegations unless the page says convicted or a guilty plea. Presence not stated unless the page says so.",
+    "photo": "",
+    "via": "DOJ press feed",
+    "sourceUrl": "https://www.justice.gov/usao-cdca/pr/us-attorneys-office-highlights-10-its-most-significant-law-enforcement-accomplishments",
+    "voting": false,
+    "origin": "Medicare / Medicaid",
+    "confirmedBy": "DOJ",
+    "lat": 34.0522,
+    "lon": -118.2437,
+    "presence": "not_stated",
+    "scheme": "In September",
+    "schemeId": "harvest-https-www-justice-gov-usao-cdca-pr-us-attorneys--5924d2eb6e"
   }
 ]
