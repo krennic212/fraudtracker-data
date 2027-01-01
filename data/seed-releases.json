@@ -5395,7 +5395,7 @@
       "usdAlleged": 65600000
     },
     {
-      "date": "2026-12-31",
+      "date": "2026-12-17",
       "link": "https://www.justice.gov/usao-ndok/pr/former-ottawa-tribe-employee-sentenced-federal-prison-embezzling-more-105000",
       "title": "Former Ottawa Tribe Employee Sentenced to Federal Prison for Embezzling More Than $105,000",
       "stage": "Sentenced",
@@ -5403,6 +5403,7 @@
       "names": [
         "Terril Massey"
       ],
+      "keepApproved": "Krennic 2027-01-01: add Terril Massey (Ottawa Tribe embezzlement, Fraud Ledger PR #9). Case-scoped keep for this one release only; the keep rules are unchanged.",
       "schemeKey": "ndok-massey-ottawa-tribe",
       "usdAlleged": 105487
     }

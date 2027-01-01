@@ -29505,5 +29505,31 @@
     "presence": "not_stated",
     "scheme": "In September",
     "schemeId": "harvest-https-www-justice-gov-usao-cdca-pr-us-attorneys--5924d2eb6e"
+  },
+  {
+    "name": "Terril Massey",
+    "city": "Tulsa, OK",
+    "crime": "Former Ottawa Tribe Employee Sentenced to Federal Prison for Embezzling More Than $105,000",
+    "usa": "Former Ottawa Tribe Employee Sentenced to Federal Prison for Embezzling More Than $105,000",
+    "foreign": "Not stated in post",
+    "picked": "12/17/2026",
+    "entered": "Amount not stated",
+    "office": "TheJusticeDept",
+    "id": "harvest-https-www-justice-gov-usao-ndok-pr-former-ottawa-11839942aa",
+    "when": "2026-12-17",
+    "text": "Former Ottawa Tribe Employee Sentenced to Federal Prison for Embezzling More Than $105,000. TULSA, Okla. – Terril Massey, 59, of Wyandotte, Oklahoma, a former employee of the Ottawa Tribe of Oklahoma, was sentenced Wednesday in federal court for embezzling more than $105,000 from the Tribe through a nearly two years-long fraud scheme. Terril Massey was sentenced by United States District Judge Sara E. Hill to four months in federal prison followed by four months of home detention and five years of supervised release. The Court also ordered Massey to pay $105,487.14 in restitution to the Ottawa Tribe of Oklahoma. According to court documents, Massey worked as an accountant for the Ottawa Tribe of Oklahoma from approximately 2006 until September 2023. From October 2021 through September 2023, Massey embezzled approximately $105,487 by issuing at least 57 unauthorized checks to hers Source: official Justice Department press. Stage: Sentenced. Charges are allegations unless the page says convicted or a guilty plea. Presence not stated unless the page says so.",
+    "photo": "",
+    "via": "DOJ press feed",
+    "sourceUrl": "https://www.justice.gov/usao-ndok/pr/former-ottawa-tribe-employee-sentenced-federal-prison-embezzling-more-105000",
+    "voting": false,
+    "origin": "Federal program (see release)",
+    "confirmedBy": "DOJ",
+    "lat": 36.154,
+    "lon": -95.9928,
+    "presence": "not_stated",
+    "scheme": "Terril Massey",
+    "schemeId": "harvest-https-www-justice-gov-usao-ndok-pr-former-ottawa-b2d9bc1d80-ndok-massey-ottawa-tribe",
+    "usdAlleged": 105487,
+    "stage": "Sentenced"
   }
 ]
